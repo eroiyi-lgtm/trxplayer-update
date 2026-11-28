@@ -1,19 +1,19 @@
 {
- "version": "2.14.31",
+ "version": "2.14.32",
  "code": 21431,
- "apk": "trxplayer-2.14.31.apk",
- "sha256": "c0a88154924f6f21efd1f12fc5b547ccc7d80dce2fc864681ce49a68743dacbe",
+ "apk": "trxplayer-2.14.32.apk",
+ "sha256": "cf8686f2f583f6ed183ea25be6466a63841191bfa0e641f6a0051049d7f09b4d",
  "web": {
-  "version": "2.14.31",
-  "url": "lg-2.14.31.html",
-  "sha256": "e35d0bed815192aabeadfaeeca9caf1d9084d7c4cde2564d58dacc2c014c6292"
+  "version": "2.14.32",
+  "url": "lg-2.14.32.html",
+  "sha256": "1e4e64e5481c6eb8aa3511083ef0ed758a810077180db8a23d9e6b37a0d0a2df"
  },
  "tizen": {
-  "version": "2.14.31",
-  "url": "tizen-2.14.31.html",
-  "sha256": "e5eb33732603724aa17bb2616cb685d3c54e932cf7f2820526dba06104a862b8"
+  "version": "2.14.32",
+  "url": "tizen-2.14.32.html",
+  "sha256": "4ea9009bc9e9a419dbc637ffff872cbab88b3620271beeff4ea982daaf6172ac"
  },
  "notes": [
-  "Neu: schwarzes Design, neues Logo, Player-Knöpfe, Versionen, Live von Anfang an, Download, Handy zum TV senden"
+  "Neu: Kategorien links (zuklappbar), großes Bild über den ganzen Hintergrund, Favoriten, roter Fortschrittsbalken"
  ]
 }
