@@ -1,19 +1,19 @@
 {
- "version": "2.14.34",
+ "version": "2.14.35",
  "code": 21431,
- "apk": "trxplayer-2.14.34.apk",
- "sha256": "67c1cd3b3849fccf2f1df968d9f7fd579a61c290be2b4837df90476ddd3f9b5f",
+ "apk": "trxplayer-2.14.35.apk",
+ "sha256": "a0fcf016f2a3c9a153deceb96c862064b07d587494d328a5a9aac4ef0ff86849",
  "web": {
-  "version": "2.14.34",
-  "url": "lg-2.14.34.html",
-  "sha256": "b316bcc703300eda328b7ce40e4cb22de2fd920df4f3e1d8d0a40109ff48ffe2"
+  "version": "2.14.35",
+  "url": "lg-2.14.35.html",
+  "sha256": "439a0461155b37e452b563ef1e4781d72e7c540d1794f9fe9bdf05d04a42f2ea"
  },
  "tizen": {
-  "version": "2.14.34",
-  "url": "tizen-2.14.34.html",
-  "sha256": "5c0d6e4e5c9d93be39d640c63a3599ccf74c09201cb1ad9b2e7ee96f3464fdb3"
+  "version": "2.14.35",
+  "url": "tizen-2.14.35.html",
+  "sha256": "33879306d416ef55b1ea726b080ee818b0fb0be6cddbe536babbaf1eefaf4e6f"
  },
  "notes": [
-  "Neu: Live zurückspulen, Tagesplan, Sport, neue TV-Startseite und Filmseite, Multi-View, großer TV-Guide stabil"
+  "Kategorien-Leiste bleibt so, wie du sie auf- oder zugeklappt hast"
  ]
 }
