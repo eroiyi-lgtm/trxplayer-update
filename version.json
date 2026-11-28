@@ -1,19 +1,19 @@
 {
- "version": "2.14.32",
+ "version": "2.14.34",
  "code": 21431,
- "apk": "trxplayer-2.14.32.apk",
- "sha256": "cf8686f2f583f6ed183ea25be6466a63841191bfa0e641f6a0051049d7f09b4d",
+ "apk": "trxplayer-2.14.34.apk",
+ "sha256": "67c1cd3b3849fccf2f1df968d9f7fd579a61c290be2b4837df90476ddd3f9b5f",
  "web": {
-  "version": "2.14.32",
-  "url": "lg-2.14.32.html",
-  "sha256": "1e4e64e5481c6eb8aa3511083ef0ed758a810077180db8a23d9e6b37a0d0a2df"
+  "version": "2.14.34",
+  "url": "lg-2.14.34.html",
+  "sha256": "b316bcc703300eda328b7ce40e4cb22de2fd920df4f3e1d8d0a40109ff48ffe2"
  },
  "tizen": {
-  "version": "2.14.32",
-  "url": "tizen-2.14.32.html",
-  "sha256": "4ea9009bc9e9a419dbc637ffff872cbab88b3620271beeff4ea982daaf6172ac"
+  "version": "2.14.34",
+  "url": "tizen-2.14.34.html",
+  "sha256": "5c0d6e4e5c9d93be39d640c63a3599ccf74c09201cb1ad9b2e7ee96f3464fdb3"
  },
  "notes": [
-  "Neu: Kategorien links (zuklappbar), großes Bild über den ganzen Hintergrund, Favoriten, roter Fortschrittsbalken"
+  "Neu: Live zurückspulen, Tagesplan, Sport, neue TV-Startseite und Filmseite, Multi-View, großer TV-Guide stabil"
  ]
 }
