@@ -1,19 +1,19 @@
 {
- "version": "2.14.30",
- "code": 21427,
- "apk": "trxplayer-2.14.30.apk",
- "sha256": "b4dc4dcd5ad52978691e59b72824737440461b4a7c726ad3428637d6c303893c",
+ "version": "2.14.31",
+ "code": 21431,
+ "apk": "trxplayer-2.14.31.apk",
+ "sha256": "c0a88154924f6f21efd1f12fc5b547ccc7d80dce2fc864681ce49a68743dacbe",
  "web": {
-  "version": "2.14.30",
-  "url": "lg-2.14.30.html",
-  "sha256": "ec96ff62e22f1b929a4f6edac97328a68a8d2e4b9f2296122b2215c9ae1ed242"
+  "version": "2.14.31",
+  "url": "lg-2.14.31.html",
+  "sha256": "e35d0bed815192aabeadfaeeca9caf1d9084d7c4cde2564d58dacc2c014c6292"
  },
  "tizen": {
-  "version": "2.14.30",
-  "url": "tizen-2.14.30.html",
-  "sha256": "311d1bf7dd1ea81a2c32ef2058c862ddd640d596a15c102872a895fa11f707e2"
+  "version": "2.14.31",
+  "url": "tizen-2.14.31.html",
+  "sha256": "e5eb33732603724aa17bb2616cb685d3c54e932cf7f2820526dba06104a862b8"
  },
  "notes": [
-  "Neu: Sport-Bereich, Handy mit 5 Reitern unten, neue Live-Startseite, Einstellungen übersichtlicher"
+  "Neu: schwarzes Design, neues Logo, Player-Knöpfe, Versionen, Live von Anfang an, Download, Handy zum TV senden"
  ]
 }
