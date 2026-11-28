@@ -1,19 +1,19 @@
 {
- "version": "2.14.28",
+ "version": "2.14.29",
  "code": 21427,
- "apk": "trxplayer-2.14.28.apk",
- "sha256": "3fbc9f707c6d019f4d685dc3d79c62ba031fa80bd68e2e832a273a468c31f439",
+ "apk": "trxplayer-2.14.29.apk",
+ "sha256": "fdc13e852915daf96b7ee9c3f8353e3fe74497b8faf9cd00e7f1352881d1177f",
  "web": {
-  "version": "2.14.28",
-  "url": "lg-2.14.28.html",
-  "sha256": "61d377d30a6b4ea835b0db55c72dbb61dba4c4103d32affd926a8e01fabdfdab"
+  "version": "2.14.29",
+  "url": "lg-2.14.29.html",
+  "sha256": "5ce77d02208eab0d78327252e6cc30ec9d5132b517bc98d0e56eb30607478819"
  },
  "tizen": {
-  "version": "2.14.28",
-  "url": "tizen-2.14.28.html",
-  "sha256": "960e1ae3c775918a066eb022ea16ba14da22ea1b3c61d883369067a6051a6098"
+  "version": "2.14.29",
+  "url": "tizen-2.14.29.html",
+  "sha256": "bfcf56892097475a6bdcbdb7b4491b957bf4d2313db3e458aa573f599c948172"
  },
  "notes": [
-  "Neu: Länderflaggen, Tier-Profilbilder, Untertitel online suchen, neues Start-Logo, Handy-Live-TV mit Bild oben, schneller"
+  "Fix: Start hängt nicht mehr unsichtbar bei der Anmeldung – klarer Hinweis und neu versuchen"
  ]
 }
