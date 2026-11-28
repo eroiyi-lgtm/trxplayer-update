@@ -1,19 +1,19 @@
 {
- "version": "2.14.29",
+ "version": "2.14.30",
  "code": 21427,
- "apk": "trxplayer-2.14.29.apk",
- "sha256": "fdc13e852915daf96b7ee9c3f8353e3fe74497b8faf9cd00e7f1352881d1177f",
+ "apk": "trxplayer-2.14.30.apk",
+ "sha256": "b4dc4dcd5ad52978691e59b72824737440461b4a7c726ad3428637d6c303893c",
  "web": {
-  "version": "2.14.29",
-  "url": "lg-2.14.29.html",
-  "sha256": "5ce77d02208eab0d78327252e6cc30ec9d5132b517bc98d0e56eb30607478819"
+  "version": "2.14.30",
+  "url": "lg-2.14.30.html",
+  "sha256": "ec96ff62e22f1b929a4f6edac97328a68a8d2e4b9f2296122b2215c9ae1ed242"
  },
  "tizen": {
-  "version": "2.14.29",
-  "url": "tizen-2.14.29.html",
-  "sha256": "bfcf56892097475a6bdcbdb7b4491b957bf4d2313db3e458aa573f599c948172"
+  "version": "2.14.30",
+  "url": "tizen-2.14.30.html",
+  "sha256": "311d1bf7dd1ea81a2c32ef2058c862ddd640d596a15c102872a895fa11f707e2"
  },
  "notes": [
-  "Fix: Start hängt nicht mehr unsichtbar bei der Anmeldung – klarer Hinweis und neu versuchen"
+  "Neu: Sport-Bereich, Handy mit 5 Reitern unten, neue Live-Startseite, Einstellungen übersichtlicher"
  ]
 }
