@@ -1,19 +1,19 @@
 {
- "version": "2.14.64",
+ "version": "2.14.65",
  "code": 21431,
- "apk": "trxplayer-2.14.64.apk",
- "sha256": "85882a2c5c6d980b334ec9adbef684840d2b14dd4e5ecf67187b1e3b89cf3e52",
+ "apk": "trxplayer-2.14.65.apk",
+ "sha256": "01ca4e1fad56092906d40ad131ae92528eaf947238b5b6a5937647241c7ecc58",
  "web": {
-  "version": "2.14.64",
-  "url": "lg-2.14.64.html",
-  "sha256": "1e003f950c071e763974c148137a0eaa6222b2a6d59e9e4b6db1c3575fef4a82"
+  "version": "2.14.65",
+  "url": "lg-2.14.65.html",
+  "sha256": "f49817a9459ad62eb20f71932561b79c159f0c808c92159e6ca5ea12757f2021"
  },
  "tizen": {
-  "version": "2.14.64",
-  "url": "tizen-2.14.64.html",
-  "sha256": "aeebda53b045bf3efa139f4e3f55c5d73195b0b4723fb448f9d172d3c1f46682"
+  "version": "2.14.65",
+  "url": "tizen-2.14.65.html",
+  "sha256": "f53fdc4d91c2b3aa22f7c68f7b00a46af1fd4e62f522254dbc0179db18ad4f68"
  },
  "notes": [
-  "Zeitleiste im Player: Sendungszeiten, Minuten hinter Live, LIVE-Knopf"
+  "Handy: Spulleiste mit dem Finger ziehen, Zeit-Blase, ein Sprung beim Loslassen"
  ]
 }
