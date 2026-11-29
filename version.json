@@ -1,19 +1,19 @@
 {
- "version": "2.14.58",
+ "version": "2.14.59",
  "code": 21431,
- "apk": "trxplayer-2.14.58.apk",
- "sha256": "2edeed5876d7f9ed2ee7832c115163c17edaf64e1f6b2508420d0639d59d0a19",
+ "apk": "trxplayer-2.14.59.apk",
+ "sha256": "a0be75a4fc0954bc69bb916f14cebd457d780af481e33b5862e8a94027d9060a",
  "web": {
-  "version": "2.14.58",
-  "url": "lg-2.14.58.html",
-  "sha256": "6b6b90a5c02bf3485488c0773c110fe6f9541645874a3fa3e02c1bd5b480a6a1"
+  "version": "2.14.59",
+  "url": "lg-2.14.59.html",
+  "sha256": "44573ac51aa1674b967ca89c4b67591ed17f144fca4d5151818d06419602425f"
  },
  "tizen": {
-  "version": "2.14.58",
-  "url": "tizen-2.14.58.html",
-  "sha256": "93cab3f07900f3aee1b203ad744b50afedc3353ac5a8071e399e6550ef1afd2e"
+  "version": "2.14.59",
+  "url": "tizen-2.14.59.html",
+  "sha256": "314922ee9a7ab3dfed0eaad55c2489f161e6847c5ba628afecee1da2f7d2af17"
  },
  "notes": [
-  "Yopla 1:1: Handy Highlights-Start, Live-Spielerseite, Mini-Bild; TV Leiste oben, Live-Guide als Start"
+  "Schnellerer Senderwechsel, schnelles Durchschalten, sofortiges Neuverbinden"
  ]
 }
