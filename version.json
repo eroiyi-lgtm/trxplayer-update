@@ -1,19 +1,19 @@
 {
- "version": "2.14.40",
+ "version": "2.14.43",
  "code": 21431,
- "apk": "trxplayer-2.14.40.apk",
- "sha256": "df9cf7bec67e166e4e248005251ed238086540730b9d0ea020008fcd2f8ded2f",
+ "apk": "trxplayer-2.14.43.apk",
+ "sha256": "6fdae4d3b794105115a9e846d3661c023aa909dc25b08acda6b99b61974ad956",
  "web": {
-  "version": "2.14.40",
-  "url": "lg-2.14.40.html",
-  "sha256": "1e7aeddafb0f687d3f7e4becf6d0f2d0b059cee7f97af37f4dd920130ad4b8f4"
+  "version": "2.14.43",
+  "url": "lg-2.14.43.html",
+  "sha256": "9793caaece864e3f49eb691ef2713854a7bb7a01a5654dba8d5905a9d668f87c"
  },
  "tizen": {
-  "version": "2.14.40",
-  "url": "tizen-2.14.40.html",
-  "sha256": "daad7de320ba3e5665e401901c3564acd90c5a0d2d46b70e193b532239b54db5"
+  "version": "2.14.43",
+  "url": "tizen-2.14.43.html",
+  "sha256": "b2f1c1e9da4d3ad7fefa37df9e6fdbd289c0c4adb5e7d20c00b63fa43c47a767"
  },
  "notes": [
-  "Neu: Handy-Startseite mit Kacheln Live-TV, Filme, Serien, Sport"
+  "Kategorien-Leiste breiter und offen, Handy-Live: Sender läuft sofort, Senderliste ganz oben"
  ]
 }
