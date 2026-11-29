@@ -1,19 +1,19 @@
 {
- "version": "2.14.35",
+ "version": "2.14.37",
  "code": 21431,
- "apk": "trxplayer-2.14.35.apk",
- "sha256": "a0fcf016f2a3c9a153deceb96c862064b07d587494d328a5a9aac4ef0ff86849",
+ "apk": "trxplayer-2.14.37.apk",
+ "sha256": "f3ba51b1e6788e77696c543771f6b97327f365775def4bdbc8c0792ceb045065",
  "web": {
-  "version": "2.14.35",
-  "url": "lg-2.14.35.html",
-  "sha256": "439a0461155b37e452b563ef1e4781d72e7c540d1794f9fe9bdf05d04a42f2ea"
+  "version": "2.14.37",
+  "url": "lg-2.14.37.html",
+  "sha256": "e6b97b4fe7b12ee4f33f5635fad85e297c91a03f3fdc0a74e10781138ee55df6"
  },
  "tizen": {
-  "version": "2.14.35",
-  "url": "tizen-2.14.35.html",
-  "sha256": "33879306d416ef55b1ea726b080ee818b0fb0be6cddbe536babbaf1eefaf4e6f"
+  "version": "2.14.37",
+  "url": "tizen-2.14.37.html",
+  "sha256": "b31e749838c1e4791ed4ca59bc5ec198ddea63ae53541e2d3ff10a897bfab3a2"
  },
  "notes": [
-  "Kategorien-Leiste bleibt so, wie du sie auf- oder zugeklappt hast"
+  "Neu: Live ist der Start, Leiste oben wie Yopla, Kategorien rechts auf der Live-Startseite"
  ]
 }
