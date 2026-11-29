@@ -1,19 +1,19 @@
 {
- "version": "2.14.65",
- "code": 21431,
- "apk": "trxplayer-2.14.65.apk",
- "sha256": "01ca4e1fad56092906d40ad131ae92528eaf947238b5b6a5937647241c7ecc58",
+ "version": "2.15.1",
+ "code": 21500,
+ "apk": "trxplayer-2.15.1.apk",
+ "sha256": "760f0b488e0045940efccc8c6f25f584218db28d74e39bbbfa9b8a6746fcd713",
  "web": {
-  "version": "2.14.65",
-  "url": "lg-2.14.65.html",
-  "sha256": "f49817a9459ad62eb20f71932561b79c159f0c808c92159e6ca5ea12757f2021"
+  "version": "2.15.1",
+  "url": "lg-2.15.1.html",
+  "sha256": "e82a723afcd9dc5ff54ad6b8b890e58bc6552450379f610765893ef43d23a2d0"
  },
  "tizen": {
-  "version": "2.14.65",
-  "url": "tizen-2.14.65.html",
-  "sha256": "f53fdc4d91c2b3aa22f7c68f7b00a46af1fd4e62f522254dbc0179db18ad4f68"
+  "version": "2.15.1",
+  "url": "tizen-2.15.1.html",
+  "sha256": "d6a12126d3c75cdcc828e8cde0a284f184fd20930ca05532e45dc26d027b7c29"
  },
  "notes": [
-  "Handy: Spulleiste mit dem Finger ziehen, Zeit-Blase, ein Sprung beim Loslassen"
+  "Filme und Serien starten schneller (Android-Player mit Zwischenspeicher, neue APK). Start-Wand mit Postern statt Lade-Ring."
  ]
 }
