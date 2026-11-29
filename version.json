@@ -1,19 +1,19 @@
 {
- "version": "2.14.60",
+ "version": "2.14.62",
  "code": 21431,
- "apk": "trxplayer-2.14.60.apk",
- "sha256": "c7a632854dfa81be3454a28f6e00c9fa1bf5b49286ea5504b17ce35b3020efe9",
+ "apk": "trxplayer-2.14.62.apk",
+ "sha256": "7290343b4dd2a4316de79a2b7fb8acff56849bc7a6ed0e543add6b933b0e4aa3",
  "web": {
-  "version": "2.14.60",
-  "url": "lg-2.14.60.html",
-  "sha256": "11d56d7731219d0ba349196069914617b588a1a2d959b1a9e96ae08b8ddfecdb"
+  "version": "2.14.62",
+  "url": "lg-2.14.62.html",
+  "sha256": "c5f84244a4b78c1738110c51fc56396d42bc523349278473a139a6d471132143"
  },
  "tizen": {
-  "version": "2.14.60",
-  "url": "tizen-2.14.60.html",
-  "sha256": "736580aee3c23724cc233e6544b1fc0c76c5ce108a49e7c752660bf4c5383d0b"
+  "version": "2.14.62",
+  "url": "tizen-2.14.62.html",
+  "sha256": "0eba62ff7d599288c0364065e3b5ec6489f807c49029e25e730d817a0319be9a"
  },
  "notes": [
-  "Start-Intro: Bilderwand mit Moxvela-Logo auf TV und Handy"
+  "Glas-Look (Handy echtes Glas, TV Glas-Optik); TV-Guide-Fixes, Fokus-Schrift LG"
  ]
 }
