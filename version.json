@@ -1,19 +1,19 @@
 {
- "version": "2.14.43",
+ "version": "2.14.44",
  "code": 21431,
- "apk": "trxplayer-2.14.43.apk",
- "sha256": "6fdae4d3b794105115a9e846d3661c023aa909dc25b08acda6b99b61974ad956",
+ "apk": "trxplayer-2.14.44.apk",
+ "sha256": "516156281a994c19b27e612d027c477a966b33455c7edcb724dbd2f5bc0ea505",
  "web": {
-  "version": "2.14.43",
-  "url": "lg-2.14.43.html",
-  "sha256": "9793caaece864e3f49eb691ef2713854a7bb7a01a5654dba8d5905a9d668f87c"
+  "version": "2.14.44",
+  "url": "lg-2.14.44.html",
+  "sha256": "2057319fc94ff61a4b955f46e78686a5fc7e9b1d34609b3fbb8a108cf5b46f4d"
  },
  "tizen": {
-  "version": "2.14.43",
-  "url": "tizen-2.14.43.html",
-  "sha256": "b2f1c1e9da4d3ad7fefa37df9e6fdbd289c0c4adb5e7d20c00b63fa43c47a767"
+  "version": "2.14.44",
+  "url": "tizen-2.14.44.html",
+  "sha256": "8c02512a23a5bbef5e3c9be5575ba36d693ca37df54f8a6f6b2ca89a89f3733e"
  },
  "notes": [
-  "Kategorien-Leiste breiter und offen, Handy-Live: Sender läuft sofort, Senderliste ganz oben"
+  "Player: Zurück-Pfeil, Ton & Untertitel in zwei Spalten, Filme/Serien schneller"
  ]
 }
