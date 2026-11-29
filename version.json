@@ -1,19 +1,19 @@
 {
- "version": "2.14.59",
+ "version": "2.14.60",
  "code": 21431,
- "apk": "trxplayer-2.14.59.apk",
- "sha256": "a0be75a4fc0954bc69bb916f14cebd457d780af481e33b5862e8a94027d9060a",
+ "apk": "trxplayer-2.14.60.apk",
+ "sha256": "c7a632854dfa81be3454a28f6e00c9fa1bf5b49286ea5504b17ce35b3020efe9",
  "web": {
-  "version": "2.14.59",
-  "url": "lg-2.14.59.html",
-  "sha256": "44573ac51aa1674b967ca89c4b67591ed17f144fca4d5151818d06419602425f"
+  "version": "2.14.60",
+  "url": "lg-2.14.60.html",
+  "sha256": "11d56d7731219d0ba349196069914617b588a1a2d959b1a9e96ae08b8ddfecdb"
  },
  "tizen": {
-  "version": "2.14.59",
-  "url": "tizen-2.14.59.html",
-  "sha256": "314922ee9a7ab3dfed0eaad55c2489f161e6847c5ba628afecee1da2f7d2af17"
+  "version": "2.14.60",
+  "url": "tizen-2.14.60.html",
+  "sha256": "736580aee3c23724cc233e6544b1fc0c76c5ce108a49e7c752660bf4c5383d0b"
  },
  "notes": [
-  "Schnellerer Senderwechsel, schnelles Durchschalten, sofortiges Neuverbinden"
+  "Start-Intro: Bilderwand mit Moxvela-Logo auf TV und Handy"
  ]
 }
