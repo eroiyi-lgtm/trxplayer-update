@@ -1,19 +1,19 @@
 {
- "version": "2.14.39",
+ "version": "2.14.40",
  "code": 21431,
- "apk": "trxplayer-2.14.39.apk",
- "sha256": "bee3ed6a24347b8a2fdc30f6125385946ea7fedf846c6fc48233553d68d5f9c9",
+ "apk": "trxplayer-2.14.40.apk",
+ "sha256": "df9cf7bec67e166e4e248005251ed238086540730b9d0ea020008fcd2f8ded2f",
  "web": {
-  "version": "2.14.39",
-  "url": "lg-2.14.39.html",
-  "sha256": "bf943a47171b875a86b682af6cfac0628c071f02604255244cfc8e649e173015"
+  "version": "2.14.40",
+  "url": "lg-2.14.40.html",
+  "sha256": "1e7aeddafb0f687d3f7e4becf6d0f2d0b059cee7f97af37f4dd920130ad4b8f4"
  },
  "tizen": {
-  "version": "2.14.39",
-  "url": "tizen-2.14.39.html",
-  "sha256": "238cb28bdc0323f15a5e73d3b61911f77739a9c5729ff7ffceea7ccbeec1aecc"
+  "version": "2.14.40",
+  "url": "tizen-2.14.40.html",
+  "sha256": "daad7de320ba3e5665e401901c3564acd90c5a0d2d46b70e193b532239b54db5"
  },
  "notes": [
-  "Neu: Handy-Startseite, Kategorien-Knopf, Sport mit Flaggen und Vereinsfarben"
+  "Neu: Handy-Startseite mit Kacheln Live-TV, Filme, Serien, Sport"
  ]
 }
