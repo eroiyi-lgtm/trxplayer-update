@@ -1,19 +1,19 @@
 {
- "version": "2.14.62",
+ "version": "2.14.63",
  "code": 21431,
- "apk": "trxplayer-2.14.62.apk",
- "sha256": "7290343b4dd2a4316de79a2b7fb8acff56849bc7a6ed0e543add6b933b0e4aa3",
+ "apk": "trxplayer-2.14.63.apk",
+ "sha256": "996c61ba443759e56e47db36811af188432572514a6f4b6c91d5824c84b53eb3",
  "web": {
-  "version": "2.14.62",
-  "url": "lg-2.14.62.html",
-  "sha256": "c5f84244a4b78c1738110c51fc56396d42bc523349278473a139a6d471132143"
+  "version": "2.14.63",
+  "url": "lg-2.14.63.html",
+  "sha256": "7f1baeb3b10f8d8d7d94a1ad977bc7f7bd6d2fa9dd72267f8f5b81153f85e7eb"
  },
  "tizen": {
-  "version": "2.14.62",
-  "url": "tizen-2.14.62.html",
-  "sha256": "0eba62ff7d599288c0364065e3b5ec6489f807c49029e25e730d817a0319be9a"
+  "version": "2.14.63",
+  "url": "tizen-2.14.63.html",
+  "sha256": "ea16aca0df5e76491164623ffc28f7d081391bfa4b6bbed4c10dfb759ceeb420"
  },
  "notes": [
-  "Glas-Look (Handy echtes Glas, TV Glas-Optik); TV-Guide-Fixes, Fokus-Schrift LG"
+  "Live und Archiv als durchgehende Zeitleiste: zurückspulen, pausieren, bis live vorspulen"
  ]
 }
