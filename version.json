@@ -1,19 +1,19 @@
 {
- "version": "2.14.56",
+ "version": "2.14.58",
  "code": 21431,
- "apk": "trxplayer-2.14.56.apk",
- "sha256": "b5c0d331d3d1bb330c92a16dca44d6ea5221b57180bf3f0cd5c1f82da29b135d",
+ "apk": "trxplayer-2.14.58.apk",
+ "sha256": "2edeed5876d7f9ed2ee7832c115163c17edaf64e1f6b2508420d0639d59d0a19",
  "web": {
-  "version": "2.14.56",
-  "url": "lg-2.14.56.html",
-  "sha256": "9942d70c984c9e89b9f19efbad5f1e0630346a86b8e706f18bc243652d805905"
+  "version": "2.14.58",
+  "url": "lg-2.14.58.html",
+  "sha256": "6b6b90a5c02bf3485488c0773c110fe6f9541645874a3fa3e02c1bd5b480a6a1"
  },
  "tizen": {
-  "version": "2.14.56",
-  "url": "tizen-2.14.56.html",
-  "sha256": "644f4099ed080243cf7cf7d1f840f38b6394a813828a268864a6199e9cd8f881"
+  "version": "2.14.58",
+  "url": "tizen-2.14.58.html",
+  "sha256": "93cab3f07900f3aee1b203ad744b50afedc3353ac5a8071e399e6550ef1afd2e"
  },
  "notes": [
-  "Handy: Filme/Serien ohne doppelte Kategorie-Reihen, Titel statt leerer Poster"
+  "Yopla 1:1: Handy Highlights-Start, Live-Spielerseite, Mini-Bild; TV Leiste oben, Live-Guide als Start"
  ]
 }
