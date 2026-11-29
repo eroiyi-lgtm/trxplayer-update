@@ -1,19 +1,19 @@
 {
- "version": "2.14.52",
+ "version": "2.14.55",
  "code": 21431,
- "apk": "trxplayer-2.14.52.apk",
- "sha256": "98d53f7d69cf3f2b17f3004643b17e77da570793598afd6aeb9b93ed72fffebe",
+ "apk": "trxplayer-2.14.55.apk",
+ "sha256": "15a21157138467b425bbde1005e0e1da95f3a22e758510a160b5edd255ed19d1",
  "web": {
-  "version": "2.14.52",
-  "url": "lg-2.14.52.html",
-  "sha256": "30146871c26935a9782e78c00babdde265e4477c54489168caa842388c3a62b3"
+  "version": "2.14.55",
+  "url": "lg-2.14.55.html",
+  "sha256": "ed70779231c3c328cafa5443267453dae0a156a0ae5511e2753666820ac692a8"
  },
  "tizen": {
-  "version": "2.14.52",
-  "url": "tizen-2.14.52.html",
-  "sha256": "b81cd775c42d311045826cbf55ca167ac84cf4334e6d86a07384aa4899cbf140"
+  "version": "2.14.55",
+  "url": "tizen-2.14.55.html",
+  "sha256": "8add3be10c5f5cc71ba219edc2f8932018d0932df8039aef323c738422a14350"
  },
  "notes": [
-  "Handy: Mini-Bild Live-TV, Sport-Einstieg, Spielseite mit Sendern, Live quer; Filme/Serien-Start wie Yopla, Versionen-Blatt, Player quer, Suche; TV: Netflix-Filmseite, YouTube-Menü"
+  "TV-Guide/Menü-Fix, Stöbern alle Kategorien (TV+Handy), TV-Filmseite ohne Daumen, Handy Player-Versionen-Menü, Bild-in-Bild"
  ]
 }
