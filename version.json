@@ -1,19 +1,19 @@
 {
- "version": "2.14.37",
+ "version": "2.14.39",
  "code": 21431,
- "apk": "trxplayer-2.14.37.apk",
- "sha256": "f3ba51b1e6788e77696c543771f6b97327f365775def4bdbc8c0792ceb045065",
+ "apk": "trxplayer-2.14.39.apk",
+ "sha256": "bee3ed6a24347b8a2fdc30f6125385946ea7fedf846c6fc48233553d68d5f9c9",
  "web": {
-  "version": "2.14.37",
-  "url": "lg-2.14.37.html",
-  "sha256": "e6b97b4fe7b12ee4f33f5635fad85e297c91a03f3fdc0a74e10781138ee55df6"
+  "version": "2.14.39",
+  "url": "lg-2.14.39.html",
+  "sha256": "bf943a47171b875a86b682af6cfac0628c071f02604255244cfc8e649e173015"
  },
  "tizen": {
-  "version": "2.14.37",
-  "url": "tizen-2.14.37.html",
-  "sha256": "b31e749838c1e4791ed4ca59bc5ec198ddea63ae53541e2d3ff10a897bfab3a2"
+  "version": "2.14.39",
+  "url": "tizen-2.14.39.html",
+  "sha256": "238cb28bdc0323f15a5e73d3b61911f77739a9c5729ff7ffceea7ccbeec1aecc"
  },
  "notes": [
-  "Neu: Live ist der Start, Leiste oben wie Yopla, Kategorien rechts auf der Live-Startseite"
+  "Neu: Handy-Startseite, Kategorien-Knopf, Sport mit Flaggen und Vereinsfarben"
  ]
 }
