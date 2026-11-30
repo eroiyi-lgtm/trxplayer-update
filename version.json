@@ -1,19 +1,19 @@
 {
- "version": "2.15.28",
+ "version": "2.15.29",
  "code": 21526,
- "apk": "trxplayer-2.15.28.apk",
- "sha256": "8848f120f68bd21acb84835eedf62e494124964e1e09bfd00d23ab96a381c16e",
+ "apk": "trxplayer-2.15.29.apk",
+ "sha256": "d64dae63b9f87129ce8c30e43fc034fac551cd624e91388cb343ac250cfdb1eb",
  "web": {
-  "version": "2.15.28",
-  "url": "lg-2.15.28.html",
-  "sha256": "749e1ce30ece8d2620c55930416200a41b24a700ac3a338290426eb7c501acb7"
+  "version": "2.15.29",
+  "url": "lg-2.15.29.html",
+  "sha256": "08c78add1a37926e541395464ebba88aa25375cef6640a3954cd1e41204a7f72"
  },
  "tizen": {
-  "version": "2.15.28",
-  "url": "tizen-2.15.28.html",
-  "sha256": "83d4de5e7214530db04a06e1b2bc973739b0e07bc8b2b541d38fff4f74dcdaa2"
+  "version": "2.15.29",
+  "url": "tizen-2.15.29.html",
+  "sha256": "25fa2e3ad64aeca23a268f154426989aea7999471b11fcb70114f716a92b2d7c"
  },
  "notes": [
-  "TV wie Yopla (Live-Leiste, Senderliste mit Tagen, Guide neu, Verbunden) + gleitende Markierung in der Tableiste (Handy) und oben (TV)."
+  "Handy: Titel unter Postern, runde Reihenfolge/Filter, sauberere Detailseite, Player-Knöpfe ohne Glas."
  ]
 }
