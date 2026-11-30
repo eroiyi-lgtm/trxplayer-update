@@ -1,19 +1,19 @@
 {
- "version": "2.16.2",
+ "version": "2.16.4",
  "code": 21526,
- "apk": "trxplayer-2.16.2.apk",
- "sha256": "a731c0d1e420e036f7b9b7aa0042e09ce4c53943f711cf4da92fd0100cccd035",
+ "apk": "trxplayer-2.16.4.apk",
+ "sha256": "25f23e8878b3208258739c49f1e216930b1e06323e17eb231c1afee1effcfcb1",
  "web": {
-  "version": "2.16.2",
-  "url": "lg-2.16.2.html",
-  "sha256": "e8e453055af4b9d023846bcd1d69d147714663e9a5f6cd15152e9345e371ea58"
+  "version": "2.16.4",
+  "url": "lg-2.16.4.html",
+  "sha256": "5d73c227aa13f8c8cf14dea72f2095138e21562ae729b6ceae71d84882c3849b"
  },
  "tizen": {
-  "version": "2.16.2",
-  "url": "tizen-2.16.2.html",
-  "sha256": "a273f74a003c26019c6296a1cb764e6cf7d937686e93f794eebd1d0750534899"
+  "version": "2.16.4",
+  "url": "tizen-2.16.4.html",
+  "sha256": "3065edcc8d2f7df3dbf82bf2454e2258e4748893918a5b576318b6c2dacca5ee"
  },
  "notes": [
-  "Gratis + Premium vorbereitet (bleibt frei bis Verkauf eingerichtet), TV-Guide-Auswahl läuft mit, Live-Leiste: obere Knöpfe per Pfeil erreichbar."
+  "Netflix-Knöpfe, Apple-TV-Fokus, alte Stile weg, Untertitel mit einem Tipp herunterladen."
  ]
 }
