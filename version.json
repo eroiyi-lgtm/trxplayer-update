@@ -1,19 +1,19 @@
 {
- "version": "2.15.10",
+ "version": "2.15.11",
  "code": 21507,
- "apk": "trxplayer-2.15.10.apk",
- "sha256": "2fe115ea3d3d419ec4e520d123d48dad7bbc65b16b4390c98c59741aaf40d083",
+ "apk": "trxplayer-2.15.11.apk",
+ "sha256": "77501958df7d425afe38ab99d2dd7cfed1605e65c55a5e61c4447c780612376d",
  "web": {
-  "version": "2.15.10",
-  "url": "lg-2.15.10.html",
-  "sha256": "61971da8bf95fbadd351c87da34e2eec3a186c2a64182a6a97a8038e1f3a6caf"
+  "version": "2.15.11",
+  "url": "lg-2.15.11.html",
+  "sha256": "1f56535f687db42547fd82ae54419a9551f921183ee4cc671e8984bab9114467"
  },
  "tizen": {
-  "version": "2.15.10",
-  "url": "tizen-2.15.10.html",
-  "sha256": "d76021057d0cde00abec071ac4d62b0a1290fb2ae781c28d81aede83746822b2"
+  "version": "2.15.11",
+  "url": "tizen-2.15.11.html",
+  "sha256": "70a9921cc8f2962b2d768c80217a4fca23ba4cbc3e2d5f837cb968a1473af6fb"
  },
  "notes": [
-  "Handy-Player quer: flache Bedienung wie gewünscht (±10 s, kleine Symbole unten rechts)."
+  "Handy: Zurück aus dem Vollbild zeigt den Sender wieder groß oben. Tableiste unten in Glas-Optik."
  ]
 }
