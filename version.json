@@ -1,19 +1,19 @@
 {
- "version": "2.16.7",
+ "version": "2.16.12",
  "code": 21605,
- "apk": "trxplayer-2.16.7.apk",
- "sha256": "baf90e185977ee05c72bc84b86ab182e371cc47b19eb644862fc14d90193f423",
+ "apk": "trxplayer-2.16.12.apk",
+ "sha256": "acc4f0a62c5b802ea50651eb0aca13ebc6b39e66a0f9216e7a0dacd4af876d96",
  "web": {
-  "version": "2.16.7",
-  "url": "lg-2.16.7.html",
-  "sha256": "d525eab467df8e023581abe7e9e018a6e0cc3e48446f3c5bdb9b2203d579e313"
+  "version": "2.16.12",
+  "url": "lg-2.16.12.html",
+  "sha256": "28f835c90614b37fd7252c903d9c85000db64571065decd2f92fa0d6487db53c"
  },
  "tizen": {
-  "version": "2.16.7",
-  "url": "tizen-2.16.7.html",
-  "sha256": "826a79b01db713a4f393cb5f180a0670a781cf0def22ac87faa5f0fc3b8777c3"
+  "version": "2.16.12",
+  "url": "tizen-2.16.12.html",
+  "sha256": "4700a609c01cdf44d21c851fbd15fb5570187dc13ddec43de48818b992686175"
  },
  "notes": [
-  "Handy-Live (runde Ecken, Mini verschiebbar, Logos), TV wie Yopla: Filmseite, Filme-Start, Live-Guide, Sport."
+  "Netflix-Optik am TV (kein Glas, Fokus weiß), Guide-Navigation, Filmseite Hoch-Fix, Meldungen oben rechts."
  ]
 }
