@@ -1,19 +1,19 @@
 {
- "version": "2.15.14",
- "code": 21514,
- "apk": "trxplayer-2.15.14.apk",
- "sha256": "8e949db58843d31d3fa2f02eea4de8c601603ed166309e92ea85771547ebc110",
+ "version": "2.15.17",
+ "code": 21517,
+ "apk": "trxplayer-2.15.17.apk",
+ "sha256": "a2a0f0cb57e938d7205027f53708f0b5a476aa01bade846ce134e5cbfb6a6847",
  "web": {
-  "version": "2.15.14",
-  "url": "lg-2.15.14.html",
-  "sha256": "cd9744cc787a76548ee86492a1928f2b031794e13165a57f3d7b710403ff1e3b"
+  "version": "2.15.17",
+  "url": "lg-2.15.17.html",
+  "sha256": "6cb87372a180efc89fe5e004e7ac5b06960f4cc52fcde35e63a33869c20710ca"
  },
  "tizen": {
-  "version": "2.15.14",
-  "url": "tizen-2.15.14.html",
-  "sha256": "7ddf5666899eb5a3d925d351e5ed3b8f392c156766435859ff2701bf1922e5fa"
+  "version": "2.15.17",
+  "url": "tizen-2.15.17.html",
+  "sha256": "81728f248be7cef26f004ce45676dd47c75d58b1a068966139599391e8c6176f"
  },
  "notes": [
-  "Schneller und schlanker: Aufräumen, Bilder-Zwischenspeicher am TV, Zurückspulen stabiler. Neue APK nötig."
+  "Flüssiger am Handy (native Senderliste, 90/120 Hz), Bild hochkant nicht mehr verzerrt, Glas-Optik, neuer Startbildschirm. Neue APK nötig."
  ]
 }
