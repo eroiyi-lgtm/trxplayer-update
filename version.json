@@ -1,19 +1,19 @@
 {
- "version": "2.16.12",
+ "version": "2.16.15",
  "code": 21605,
- "apk": "trxplayer-2.16.12.apk",
- "sha256": "acc4f0a62c5b802ea50651eb0aca13ebc6b39e66a0f9216e7a0dacd4af876d96",
+ "apk": "trxplayer-2.16.15.apk",
+ "sha256": "75843cfb14acde2f61844b3c5c088982413574285d3917a5aae8f35c1376a2db",
  "web": {
-  "version": "2.16.12",
-  "url": "lg-2.16.12.html",
-  "sha256": "28f835c90614b37fd7252c903d9c85000db64571065decd2f92fa0d6487db53c"
+  "version": "2.16.15",
+  "url": "lg-2.16.15.html",
+  "sha256": "a8757ae30028660fa2a4c0248ba6bd830bb10324255dd57f2ef991959079d06f"
  },
  "tizen": {
-  "version": "2.16.12",
-  "url": "tizen-2.16.12.html",
-  "sha256": "4700a609c01cdf44d21c851fbd15fb5570187dc13ddec43de48818b992686175"
+  "version": "2.16.15",
+  "url": "tizen-2.16.15.html",
+  "sha256": "e0a7ea24de1b208b5372715a78eb2e2e13ad30f2af7c0a5f5c7329bbe5e4866e"
  },
  "notes": [
-  "Netflix-Optik am TV (kein Glas, Fokus weiß), Guide-Navigation, Filmseite Hoch-Fix, Meldungen oben rechts."
+  "TV: Menü wieder Glas, Reihen wie Yopla, Spielseite, Multi-View-Einführung, Player-Leiste mit 10 s, Qualität und LIVE."
  ]
 }
