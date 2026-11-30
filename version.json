@@ -1,19 +1,19 @@
 {
- "version": "2.15.7",
+ "version": "2.15.8",
  "code": 21507,
- "apk": "trxplayer-2.15.7.apk",
- "sha256": "568c392e08144218591537bc1a9bb206442481cbda27c97394464cea94c92abd",
+ "apk": "trxplayer-2.15.8.apk",
+ "sha256": "10751b5db92a6c20c336e2027abdd403f04659b3ec7328088a01f76ba56225fe",
  "web": {
-  "version": "2.15.7",
-  "url": "lg-2.15.7.html",
-  "sha256": "eaf856fbf5f8d7d6596e5a5c0bfda8091fa36afdebb92c9b29461059a444fdd3"
+  "version": "2.15.8",
+  "url": "lg-2.15.8.html",
+  "sha256": "8d44b1a67faa9d181027c8de7c41bb2dec3db0697b62a0fdafec636b181273d7"
  },
  "tizen": {
-  "version": "2.15.7",
-  "url": "tizen-2.15.7.html",
-  "sha256": "89120fe5a292d97428e02b2deb49139d2da8e8246401928c21777f6ab9deb9b3"
+  "version": "2.15.8",
+  "url": "tizen-2.15.8.html",
+  "sha256": "11669fa1efbb84cfb5ed8f465aa9e35dffd4197bdcbce20fc7d9ad5a0e543c79"
  },
  "notes": [
-  "Neuer TV-Guide mit internationalen EPG-Quellen und automatischer Sender-Zuordnung. Neue Untertitel-Engine (auch Live-Untertitel). Neue APK nötig."
+  "Sport am TV mit echten Spieldaten (Bundesliga 1–3), Tabelle, Spieldetails. CH+ schaltet richtig. Lizenzen ergänzt."
  ]
 }
