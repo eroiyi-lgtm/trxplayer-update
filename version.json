@@ -1,19 +1,19 @@
 {
- "version": "2.15.17",
+ "version": "2.15.19",
  "code": 21517,
- "apk": "trxplayer-2.15.17.apk",
- "sha256": "a2a0f0cb57e938d7205027f53708f0b5a476aa01bade846ce134e5cbfb6a6847",
+ "apk": "trxplayer-2.15.19.apk",
+ "sha256": "12b7b10e4e7f5f115f3d1743f299cba6ca9733d3db4dfa574f815933a8f7a07d",
  "web": {
-  "version": "2.15.17",
-  "url": "lg-2.15.17.html",
-  "sha256": "6cb87372a180efc89fe5e004e7ac5b06960f4cc52fcde35e63a33869c20710ca"
+  "version": "2.15.19",
+  "url": "lg-2.15.19.html",
+  "sha256": "865b70c2816679721fd4fed04158372b7914504b3545853bc99a10d03fcaa5e2"
  },
  "tizen": {
-  "version": "2.15.17",
-  "url": "tizen-2.15.17.html",
-  "sha256": "81728f248be7cef26f004ce45676dd47c75d58b1a068966139599391e8c6176f"
+  "version": "2.15.19",
+  "url": "tizen-2.15.19.html",
+  "sha256": "e7b9309d7a970371259e007c1141855c8031fed2f094a870fea8eaecf7efe9ba"
  },
  "notes": [
-  "Flüssiger am Handy (native Senderliste, 90/120 Hz), Bild hochkant nicht mehr verzerrt, Glas-Optik, neuer Startbildschirm. Neue APK nötig."
+  "Glas-Tropfen auch am TV, rote Fortschrittsbalken."
  ]
 }
