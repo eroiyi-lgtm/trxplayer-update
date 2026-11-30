@@ -1,19 +1,19 @@
 {
- "version": "2.15.19",
- "code": 21517,
- "apk": "trxplayer-2.15.19.apk",
- "sha256": "12b7b10e4e7f5f115f3d1743f299cba6ca9733d3db4dfa574f815933a8f7a07d",
+ "version": "2.15.24",
+ "code": 21521,
+ "apk": "trxplayer-2.15.24.apk",
+ "sha256": "b00fe7bd0561829dfa33d3e0ab4003412fee9e56424fe60c6340d5e92b13a7df",
  "web": {
-  "version": "2.15.19",
-  "url": "lg-2.15.19.html",
-  "sha256": "865b70c2816679721fd4fed04158372b7914504b3545853bc99a10d03fcaa5e2"
+  "version": "2.15.24",
+  "url": "lg-2.15.24.html",
+  "sha256": "5ebdc74c3dccf5a88ac6dfa133d20831d5f4cb6fe264d0fa475c3c5b337310d5"
  },
  "tizen": {
-  "version": "2.15.19",
-  "url": "tizen-2.15.19.html",
-  "sha256": "e7b9309d7a970371259e007c1141855c8031fed2f094a870fea8eaecf7efe9ba"
+  "version": "2.15.24",
+  "url": "tizen-2.15.24.html",
+  "sha256": "5ce52a73dcdfd5c7f03dd78e5b4b09825e6bfb3a0a09c6e2a4d7bbb997582142"
  },
  "notes": [
-  "Glas-Tropfen auch am TV, rote Fortschrittsbalken."
+  "Apple-TV-Fokus am TV: Poster hebt sich mit Glanz und Schatten, kein Rand. Enthält 2.15.23 (Laden wie verbunden) und 2.15.21 (TV-Bildrate)."
  ]
 }
