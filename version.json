@@ -1,19 +1,19 @@
 {
- "version": "2.15.3",
+ "version": "2.15.5",
  "code": 21503,
- "apk": "trxplayer-2.15.3.apk",
- "sha256": "bf672d30a369bcf3b4ecc6169151ad29641a54e75fb35f9c07f658946f5cd484",
+ "apk": "trxplayer-2.15.5.apk",
+ "sha256": "e8c7129d31552f33437730caefb77a83cf7f484a038982328dc98a1a646479a8",
  "web": {
-  "version": "2.15.3",
-  "url": "lg-2.15.3.html",
-  "sha256": "9b1995f3b5e3d0e4d54f94a0cfdc979cbbd1ab22b264a1ae1d97a52609932b78"
+  "version": "2.15.5",
+  "url": "lg-2.15.5.html",
+  "sha256": "305e4ad4fe9a53c63154e3fe925692e271778ff59270cbfdcce9e0e163ceffd8"
  },
  "tizen": {
-  "version": "2.15.3",
-  "url": "tizen-2.15.3.html",
-  "sha256": "5203f225f8e29d3b8faf472ff6f025fc50f6f2163287c7405d6787b0e9375426"
+  "version": "2.15.5",
+  "url": "tizen-2.15.5.html",
+  "sha256": "1bec93590f357b007d48f773ea08713c0a88bc4d0431484def77bfa5d4926205"
  },
  "notes": [
-  "Live-Sender anhalten und zurückspulen, auch ohne Archiv des Anbieters (Android, neue APK). Start ohne „Wer schaut?“."
+  "Start-Wand-Poster sofort da. TV: Zurück auf dem Start fragt „Beenden?“. Leeres Mini-Bild im Live-TV behoben."
  ]
 }
