@@ -1,19 +1,19 @@
 {
- "version": "2.15.11",
+ "version": "2.15.12",
  "code": 21507,
- "apk": "trxplayer-2.15.11.apk",
- "sha256": "77501958df7d425afe38ab99d2dd7cfed1605e65c55a5e61c4447c780612376d",
+ "apk": "trxplayer-2.15.12.apk",
+ "sha256": "e93c635d7e19e94c0974fd4c8a6ef16d1e842d5f66e3905d1bf189e7dbf3971c",
  "web": {
-  "version": "2.15.11",
-  "url": "lg-2.15.11.html",
-  "sha256": "1f56535f687db42547fd82ae54419a9551f921183ee4cc671e8984bab9114467"
+  "version": "2.15.12",
+  "url": "lg-2.15.12.html",
+  "sha256": "0cda650edab500c980a8af1bac562849241ba5b4c5d64b46bc84fb906c40f402"
  },
  "tizen": {
-  "version": "2.15.11",
-  "url": "tizen-2.15.11.html",
-  "sha256": "70a9921cc8f2962b2d768c80217a4fca23ba4cbc3e2d5f837cb968a1473af6fb"
+  "version": "2.15.12",
+  "url": "tizen-2.15.12.html",
+  "sha256": "2d31f0d0ab5a64adfb408c1d4e3aeda51bed9f6f3a5c32a52aacbe962ee034ed"
  },
  "notes": [
-  "Handy: Zurück aus dem Vollbild zeigt den Sender wieder groß oben. Tableiste unten in Glas-Optik."
+  "Senderlogos aus den Programmquellen, wenn der Anbieter keine liefert. Kürzere Sender-Kürzel."
  ]
 }
