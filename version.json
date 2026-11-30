@@ -1,19 +1,19 @@
 {
- "version": "2.15.5",
- "code": 21503,
- "apk": "trxplayer-2.15.5.apk",
- "sha256": "e8c7129d31552f33437730caefb77a83cf7f484a038982328dc98a1a646479a8",
+ "version": "2.15.7",
+ "code": 21507,
+ "apk": "trxplayer-2.15.7.apk",
+ "sha256": "568c392e08144218591537bc1a9bb206442481cbda27c97394464cea94c92abd",
  "web": {
-  "version": "2.15.5",
-  "url": "lg-2.15.5.html",
-  "sha256": "305e4ad4fe9a53c63154e3fe925692e271778ff59270cbfdcce9e0e163ceffd8"
+  "version": "2.15.7",
+  "url": "lg-2.15.7.html",
+  "sha256": "eaf856fbf5f8d7d6596e5a5c0bfda8091fa36afdebb92c9b29461059a444fdd3"
  },
  "tizen": {
-  "version": "2.15.5",
-  "url": "tizen-2.15.5.html",
-  "sha256": "1bec93590f357b007d48f773ea08713c0a88bc4d0431484def77bfa5d4926205"
+  "version": "2.15.7",
+  "url": "tizen-2.15.7.html",
+  "sha256": "89120fe5a292d97428e02b2deb49139d2da8e8246401928c21777f6ab9deb9b3"
  },
  "notes": [
-  "Start-Wand-Poster sofort da. TV: Zurück auf dem Start fragt „Beenden?“. Leeres Mini-Bild im Live-TV behoben."
+  "Neuer TV-Guide mit internationalen EPG-Quellen und automatischer Sender-Zuordnung. Neue Untertitel-Engine (auch Live-Untertitel). Neue APK nötig."
  ]
 }
