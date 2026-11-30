@@ -1,19 +1,19 @@
 {
- "version": "2.16.15",
- "code": 21605,
- "apk": "trxplayer-2.16.15.apk",
- "sha256": "75843cfb14acde2f61844b3c5c088982413574285d3917a5aae8f35c1376a2db",
+ "version": "2.16.17",
+ "code": 21617,
+ "apk": "trxplayer-2.16.17.apk",
+ "sha256": "26894af22ad88dcf4791a8c2b05b103f13efbd5be7140d85b050e29b48ef464f",
  "web": {
-  "version": "2.16.15",
-  "url": "lg-2.16.15.html",
-  "sha256": "a8757ae30028660fa2a4c0248ba6bd830bb10324255dd57f2ef991959079d06f"
+  "version": "2.16.17",
+  "url": "lg-2.16.17.html",
+  "sha256": "32468f026c64ed9f680ea917dbc24875e44809474fc12bd4c545a69a293a2d22"
  },
  "tizen": {
-  "version": "2.16.15",
-  "url": "tizen-2.16.15.html",
-  "sha256": "e0a7ea24de1b208b5372715a78eb2e2e13ad30f2af7c0a5f5c7329bbe5e4866e"
+  "version": "2.16.17",
+  "url": "tizen-2.16.17.html",
+  "sha256": "cebb888e5ee974aaf79f673f83a4680a5792b4464bd09089f5b24825c67cf80b"
  },
  "notes": [
-  "TV: Menü wieder Glas, Reihen wie Yopla, Spielseite, Multi-View-Einführung, Player-Leiste mit 10 s, Qualität und LIVE."
+  "2.16.17: Player stabil – weniger Buffering (Live+Filme, Android), LG Live über webOS-Player, Stream-Info Bild/Decoder"
  ]
 }
