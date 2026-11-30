@@ -1,19 +1,19 @@
 {
- "version": "2.15.1",
- "code": 21500,
- "apk": "trxplayer-2.15.1.apk",
- "sha256": "760f0b488e0045940efccc8c6f25f584218db28d74e39bbbfa9b8a6746fcd713",
+ "version": "2.15.3",
+ "code": 21503,
+ "apk": "trxplayer-2.15.3.apk",
+ "sha256": "bf672d30a369bcf3b4ecc6169151ad29641a54e75fb35f9c07f658946f5cd484",
  "web": {
-  "version": "2.15.1",
-  "url": "lg-2.15.1.html",
-  "sha256": "e82a723afcd9dc5ff54ad6b8b890e58bc6552450379f610765893ef43d23a2d0"
+  "version": "2.15.3",
+  "url": "lg-2.15.3.html",
+  "sha256": "9b1995f3b5e3d0e4d54f94a0cfdc979cbbd1ab22b264a1ae1d97a52609932b78"
  },
  "tizen": {
-  "version": "2.15.1",
-  "url": "tizen-2.15.1.html",
-  "sha256": "d6a12126d3c75cdcc828e8cde0a284f184fd20930ca05532e45dc26d027b7c29"
+  "version": "2.15.3",
+  "url": "tizen-2.15.3.html",
+  "sha256": "5203f225f8e29d3b8faf472ff6f025fc50f6f2163287c7405d6787b0e9375426"
  },
  "notes": [
-  "Filme und Serien starten schneller (Android-Player mit Zwischenspeicher, neue APK). Start-Wand mit Postern statt Lade-Ring."
+  "Live-Sender anhalten und zurückspulen, auch ohne Archiv des Anbieters (Android, neue APK). Start ohne „Wer schaut?“."
  ]
 }
