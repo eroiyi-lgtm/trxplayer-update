@@ -1,19 +1,19 @@
 {
- "version": "2.15.8",
+ "version": "2.15.9",
  "code": 21507,
- "apk": "trxplayer-2.15.8.apk",
- "sha256": "10751b5db92a6c20c336e2027abdd403f04659b3ec7328088a01f76ba56225fe",
+ "apk": "trxplayer-2.15.9.apk",
+ "sha256": "11c061012be5e50c60e1ea3eb16d6f97536ef0820165cb7e9dfe6d17552cdcac",
  "web": {
-  "version": "2.15.8",
-  "url": "lg-2.15.8.html",
-  "sha256": "8d44b1a67faa9d181027c8de7c41bb2dec3db0697b62a0fdafec636b181273d7"
+  "version": "2.15.9",
+  "url": "lg-2.15.9.html",
+  "sha256": "fec639297945aafcd200b31312b537bea55fc964c34e3af9e3304b909b7c83cd"
  },
  "tizen": {
-  "version": "2.15.8",
-  "url": "tizen-2.15.8.html",
-  "sha256": "11669fa1efbb84cfb5ed8f465aa9e35dffd4197bdcbce20fc7d9ad5a0e543c79"
+  "version": "2.15.9",
+  "url": "tizen-2.15.9.html",
+  "sha256": "ef4bfe8ebb708807e48ea574b96c0241179cd69163dc6b4df9638508040d2301"
  },
  "notes": [
-  "Sport am TV mit echten Spieldaten (Bundesliga 1–3), Tabelle, Spieldetails. CH+ schaltet richtig. Lizenzen ergänzt."
+  "Sport am Handy: „Ansehen“ startet das laufende Spiel direkt."
  ]
 }
