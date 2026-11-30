@@ -1,19 +1,19 @@
 {
- "version": "2.15.9",
+ "version": "2.15.10",
  "code": 21507,
- "apk": "trxplayer-2.15.9.apk",
- "sha256": "11c061012be5e50c60e1ea3eb16d6f97536ef0820165cb7e9dfe6d17552cdcac",
+ "apk": "trxplayer-2.15.10.apk",
+ "sha256": "2fe115ea3d3d419ec4e520d123d48dad7bbc65b16b4390c98c59741aaf40d083",
  "web": {
-  "version": "2.15.9",
-  "url": "lg-2.15.9.html",
-  "sha256": "fec639297945aafcd200b31312b537bea55fc964c34e3af9e3304b909b7c83cd"
+  "version": "2.15.10",
+  "url": "lg-2.15.10.html",
+  "sha256": "61971da8bf95fbadd351c87da34e2eec3a186c2a64182a6a97a8038e1f3a6caf"
  },
  "tizen": {
-  "version": "2.15.9",
-  "url": "tizen-2.15.9.html",
-  "sha256": "ef4bfe8ebb708807e48ea574b96c0241179cd69163dc6b4df9638508040d2301"
+  "version": "2.15.10",
+  "url": "tizen-2.15.10.html",
+  "sha256": "d76021057d0cde00abec071ac4d62b0a1290fb2ae781c28d81aede83746822b2"
  },
  "notes": [
-  "Sport am Handy: „Ansehen“ startet das laufende Spiel direkt."
+  "Handy-Player quer: flache Bedienung wie gewünscht (±10 s, kleine Symbole unten rechts)."
  ]
 }
