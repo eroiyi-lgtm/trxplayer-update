@@ -1,19 +1,19 @@
 {
- "version": "2.15.29",
+ "version": "2.16.2",
  "code": 21526,
- "apk": "trxplayer-2.15.29.apk",
- "sha256": "d64dae63b9f87129ce8c30e43fc034fac551cd624e91388cb343ac250cfdb1eb",
+ "apk": "trxplayer-2.16.2.apk",
+ "sha256": "a731c0d1e420e036f7b9b7aa0042e09ce4c53943f711cf4da92fd0100cccd035",
  "web": {
-  "version": "2.15.29",
-  "url": "lg-2.15.29.html",
-  "sha256": "08c78add1a37926e541395464ebba88aa25375cef6640a3954cd1e41204a7f72"
+  "version": "2.16.2",
+  "url": "lg-2.16.2.html",
+  "sha256": "e8e453055af4b9d023846bcd1d69d147714663e9a5f6cd15152e9345e371ea58"
  },
  "tizen": {
-  "version": "2.15.29",
-  "url": "tizen-2.15.29.html",
-  "sha256": "25fa2e3ad64aeca23a268f154426989aea7999471b11fcb70114f716a92b2d7c"
+  "version": "2.16.2",
+  "url": "tizen-2.16.2.html",
+  "sha256": "a273f74a003c26019c6296a1cb764e6cf7d937686e93f794eebd1d0750534899"
  },
  "notes": [
-  "Handy: Titel unter Postern, runde Reihenfolge/Filter, sauberere Detailseite, Player-Knöpfe ohne Glas."
+  "Gratis + Premium vorbereitet (bleibt frei bis Verkauf eingerichtet), TV-Guide-Auswahl läuft mit, Live-Leiste: obere Knöpfe per Pfeil erreichbar."
  ]
 }
