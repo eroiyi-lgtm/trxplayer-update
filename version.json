@@ -1,19 +1,19 @@
 {
- "version": "2.15.12",
- "code": 21507,
- "apk": "trxplayer-2.15.12.apk",
- "sha256": "e93c635d7e19e94c0974fd4c8a6ef16d1e842d5f66e3905d1bf189e7dbf3971c",
+ "version": "2.15.13",
+ "code": 21513,
+ "apk": "trxplayer-2.15.13.apk",
+ "sha256": "e2f18a84da269789a98ddcfa86c78390e19ad5b9822ded36b2cadbe94b1bd1ce",
  "web": {
-  "version": "2.15.12",
-  "url": "lg-2.15.12.html",
-  "sha256": "0cda650edab500c980a8af1bac562849241ba5b4c5d64b46bc84fb906c40f402"
+  "version": "2.15.13",
+  "url": "lg-2.15.13.html",
+  "sha256": "f7f809b6d308f42bee93c4db6b657de1d40836c9f0be0111fba02d57954bb1f4"
  },
  "tizen": {
-  "version": "2.15.12",
-  "url": "tizen-2.15.12.html",
-  "sha256": "2d31f0d0ab5a64adfb408c1d4e3aeda51bed9f6f3a5c32a52aacbe962ee034ed"
+  "version": "2.15.13",
+  "url": "tizen-2.15.13.html",
+  "sha256": "d9b96ac3355cea85cc6a3f258463f71b553a682cee7803cb8acab2f916c8900c"
  },
  "notes": [
-  "Senderlogos aus den Programmquellen, wenn der Anbieter keine liefert. Kürzere Sender-Kürzel."
+  "Senderlogos jetzt auch am Android-Handy (neue APK). Tableiste in Liquid-Glass-Optik."
  ]
 }
