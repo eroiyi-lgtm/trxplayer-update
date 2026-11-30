@@ -1,19 +1,19 @@
 {
- "version": "2.15.13",
- "code": 21513,
- "apk": "trxplayer-2.15.13.apk",
- "sha256": "e2f18a84da269789a98ddcfa86c78390e19ad5b9822ded36b2cadbe94b1bd1ce",
+ "version": "2.15.14",
+ "code": 21514,
+ "apk": "trxplayer-2.15.14.apk",
+ "sha256": "8e949db58843d31d3fa2f02eea4de8c601603ed166309e92ea85771547ebc110",
  "web": {
-  "version": "2.15.13",
-  "url": "lg-2.15.13.html",
-  "sha256": "f7f809b6d308f42bee93c4db6b657de1d40836c9f0be0111fba02d57954bb1f4"
+  "version": "2.15.14",
+  "url": "lg-2.15.14.html",
+  "sha256": "cd9744cc787a76548ee86492a1928f2b031794e13165a57f3d7b710403ff1e3b"
  },
  "tizen": {
-  "version": "2.15.13",
-  "url": "tizen-2.15.13.html",
-  "sha256": "d9b96ac3355cea85cc6a3f258463f71b553a682cee7803cb8acab2f916c8900c"
+  "version": "2.15.14",
+  "url": "tizen-2.15.14.html",
+  "sha256": "7ddf5666899eb5a3d925d351e5ed3b8f392c156766435859ff2701bf1922e5fa"
  },
  "notes": [
-  "Senderlogos jetzt auch am Android-Handy (neue APK). Tableiste in Liquid-Glass-Optik."
+  "Schneller und schlanker: Aufräumen, Bilder-Zwischenspeicher am TV, Zurückspulen stabiler. Neue APK nötig."
  ]
 }
