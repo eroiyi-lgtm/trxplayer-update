@@ -1,19 +1,19 @@
 {
- "version": "2.15.26",
+ "version": "2.15.28",
  "code": 21526,
- "apk": "trxplayer-2.15.26.apk",
- "sha256": "2112eb7680782e622074a2a1759809e22491c0c456f65c8ae70ee5e5f0f28c69",
+ "apk": "trxplayer-2.15.28.apk",
+ "sha256": "8848f120f68bd21acb84835eedf62e494124964e1e09bfd00d23ab96a381c16e",
  "web": {
-  "version": "2.15.26",
-  "url": "lg-2.15.26.html",
-  "sha256": "2bfb5d181325a5f3e8e3adde858c2b85dfb7d4e785afa3924a4cad5034483391"
+  "version": "2.15.28",
+  "url": "lg-2.15.28.html",
+  "sha256": "749e1ce30ece8d2620c55930416200a41b24a700ac3a338290426eb7c501acb7"
  },
  "tizen": {
-  "version": "2.15.26",
-  "url": "tizen-2.15.26.html",
-  "sha256": "0578905454d26e2ecc282f4bb831a7f4fd60087fed9672199cf4516858bb250c"
+  "version": "2.15.28",
+  "url": "tizen-2.15.28.html",
+  "sha256": "83d4de5e7214530db04a06e1b2bc973739b0e07bc8b2b541d38fff4f74dcdaa2"
  },
  "notes": [
-  "Handy randlos wie Yopla: bis unter Uhr und Navigationsleiste, Sport mit Farbschein, Spielseite als Blatt in Vereinsfarbe."
+  "TV wie Yopla (Live-Leiste, Senderliste mit Tagen, Guide neu, Verbunden) + gleitende Markierung in der Tableiste (Handy) und oben (TV)."
  ]
 }
