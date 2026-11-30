@@ -1,19 +1,19 @@
 {
- "version": "2.16.4",
- "code": 21526,
- "apk": "trxplayer-2.16.4.apk",
- "sha256": "25f23e8878b3208258739c49f1e216930b1e06323e17eb231c1afee1effcfcb1",
+ "version": "2.16.7",
+ "code": 21605,
+ "apk": "trxplayer-2.16.7.apk",
+ "sha256": "baf90e185977ee05c72bc84b86ab182e371cc47b19eb644862fc14d90193f423",
  "web": {
-  "version": "2.16.4",
-  "url": "lg-2.16.4.html",
-  "sha256": "5d73c227aa13f8c8cf14dea72f2095138e21562ae729b6ceae71d84882c3849b"
+  "version": "2.16.7",
+  "url": "lg-2.16.7.html",
+  "sha256": "d525eab467df8e023581abe7e9e018a6e0cc3e48446f3c5bdb9b2203d579e313"
  },
  "tizen": {
-  "version": "2.16.4",
-  "url": "tizen-2.16.4.html",
-  "sha256": "3065edcc8d2f7df3dbf82bf2454e2258e4748893918a5b576318b6c2dacca5ee"
+  "version": "2.16.7",
+  "url": "tizen-2.16.7.html",
+  "sha256": "826a79b01db713a4f393cb5f180a0670a781cf0def22ac87faa5f0fc3b8777c3"
  },
  "notes": [
-  "Netflix-Knöpfe, Apple-TV-Fokus, alte Stile weg, Untertitel mit einem Tipp herunterladen."
+  "Handy-Live (runde Ecken, Mini verschiebbar, Logos), TV wie Yopla: Filmseite, Filme-Start, Live-Guide, Sport."
  ]
 }
