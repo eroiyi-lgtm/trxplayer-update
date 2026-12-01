@@ -1,19 +1,19 @@
 {
- "version": "2.16.28",
+ "version": "2.16.29",
  "code": 21627,
- "apk": "trxplayer-2.16.28.apk",
- "sha256": "eb9464af24f850c69efc4508f08c19e3eae8eef0d502723a4d2deadb5af5610a",
+ "apk": "trxplayer-2.16.29.apk",
+ "sha256": "53cb234854423f4d594a591ada60d7c0562608c4351c4a074382113d1894835d",
  "web": {
-  "version": "2.16.28",
-  "url": "lg-2.16.28.html",
-  "sha256": "b07a25bfb884aee23fe5507c386a8e24db940cc84e54f94d0eb9c6d0d464acdd"
+  "version": "2.16.29",
+  "url": "lg-2.16.29.html",
+  "sha256": "f6928941624f3c42cf17c4ceaa44e63a07d46527b83eeebab88877395994631c"
  },
  "tizen": {
-  "version": "2.16.28",
-  "url": "tizen-2.16.28.html",
-  "sha256": "1722c220bc5d0b76549f086e4356b6cf1d0b9fc0d9fe67a52b5c000f46331a3e"
+  "version": "2.16.29",
+  "url": "tizen-2.16.29.html",
+  "sha256": "ea0508b4630808615a6d651943d34c06aa14664bd905f96e016ba99b7ba00cb3"
  },
  "notes": [
-  "2.16.28: Menü größer, Genres statt Anbieter-Ordner"
+  "2.16.29: flüssigeres Scrollen TV+Handy, Menü größer, Genres"
  ]
 }
