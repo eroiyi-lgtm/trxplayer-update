@@ -1,19 +1,19 @@
 {
- "version": "2.16.25",
+ "version": "2.16.26",
  "code": 21625,
- "apk": "trxplayer-2.16.25.apk",
- "sha256": "545ef877aa2bc2631450f101417ac9b954bee672d1ea45d308d91d92af187b35",
+ "apk": "trxplayer-2.16.26.apk",
+ "sha256": "100c6a4146a34abc2d3bd55c2e4df99fcf36fa1dce838ffdfc48b0c340afcf0c",
  "web": {
-  "version": "2.16.25",
-  "url": "lg-2.16.25.html",
-  "sha256": "4264f53b3004f91b8cd905ad7c762e29c1d8165be4204fe422b0fd7810423a39"
+  "version": "2.16.26",
+  "url": "lg-2.16.26.html",
+  "sha256": "5a1df60e2628af04b6ae5e01b936a2dc9867c4ee4c16aa15fb188a551ae37c59"
  },
  "tizen": {
-  "version": "2.16.25",
-  "url": "tizen-2.16.25.html",
-  "sha256": "17a092188ff7a0c17050ea56128e7ec4129d241b34276e69f4c9702cef61170a"
+  "version": "2.16.26",
+  "url": "tizen-2.16.26.html",
+  "sha256": "cf7256b6d22722a7409f120705aebd4ce8cd774c26c22f2d8e7c6ce8091a9935"
  },
  "notes": [
-  "2.16.25: Leistungsbericht und Diagnose, keine leeren Kacheln, Profilname, Handy-Banner"
+  "2.16.26: Stöbern am Handy flüssiger, Kopf überlagert nicht mehr"
  ]
 }
