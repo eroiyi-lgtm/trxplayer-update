@@ -1,22 +1,21 @@
 {
- "version": "2.16.50",
+ "version": "2.16.51",
  "code": 21627,
- "apk": "trxplayer-2.16.50.apk",
- "sha256": "65cbe13d3075dcbcae6f7ca9da66df9462e145b7566ad3c71df5e23ccb4878b5",
+ "apk": "trxplayer-2.16.51.apk",
+ "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
  "size": 2174496,
  "web": {
-  "version": "2.16.50",
-  "url": "lg-2.16.50.html",
-  "sha256": "ee8d0c612d964dfdf8432b4cd176d8ce92f334df96568fd2dd17d6723698471c"
+  "version": "2.16.51",
+  "url": "lg-2.16.51.html",
+  "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
  },
  "tizen": {
-  "version": "2.16.50",
-  "url": "tizen-2.16.50.html",
-  "sha256": "153bf3920c8713675ffb2e0361ca6404c7b43b012961e992c21dc86a4ebf6be7"
+  "version": "2.16.51",
+  "url": "tizen-2.16.51.html",
+  "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
  },
  "notes": [
-  "Filme und Serien am TV: Banner füllt fast den Bildschirm, blaugrauer Hintergrund",
-  "Länder links in der Menüzeile, feiner Rand um das Banner"
+  "Filme und Serien am TV: Titel und Knöpfe im Banner gleiten beim Bildwechsel sanft ein"
  ],
- "date": "2026-12-01T22:45:55Z"
+ "date": "2026-12-01T22:47:40Z"
 }
