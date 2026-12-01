@@ -1,19 +1,19 @@
 {
- "version": "2.16.27",
+ "version": "2.16.28",
  "code": 21627,
- "apk": "trxplayer-2.16.27.apk",
- "sha256": "e1c10feb895fd877d7f55bd939f09d1ed48071dabbaf69ab3e522de5b474f6c2",
+ "apk": "trxplayer-2.16.28.apk",
+ "sha256": "eb9464af24f850c69efc4508f08c19e3eae8eef0d502723a4d2deadb5af5610a",
  "web": {
-  "version": "2.16.27",
-  "url": "lg-2.16.27.html",
-  "sha256": "7c638268592579b866410c26a81c984235625542537dbd8a2fa6f0df6d0e9015"
+  "version": "2.16.28",
+  "url": "lg-2.16.28.html",
+  "sha256": "b07a25bfb884aee23fe5507c386a8e24db940cc84e54f94d0eb9c6d0d464acdd"
  },
  "tizen": {
-  "version": "2.16.27",
-  "url": "tizen-2.16.27.html",
-  "sha256": "0c2c8b27d79dc1a4867948b8a3dc5af44854d85030fc38c0280074e65373ced9"
+  "version": "2.16.28",
+  "url": "tizen-2.16.28.html",
+  "sha256": "1722c220bc5d0b76549f086e4356b6cf1d0b9fc0d9fe67a52b5c000f46331a3e"
  },
  "notes": [
-  "2.16.27: Eingefrorenes Bild erkennen, Ersatz-Server, Tonspur je Sender, EPG-Verschiebung je Playlist, Puffer-Profile, Absturzschutz"
+  "2.16.28: Menü größer, Genres statt Anbieter-Ordner"
  ]
 }
