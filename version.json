@@ -1,19 +1,19 @@
 {
- "version": "2.16.19",
+ "version": "2.16.20",
  "code": 21617,
- "apk": "trxplayer-2.16.19.apk",
- "sha256": "62582f1dd74e23deb388d869e410d1b1a5589ded395d9671f0bb9e44478ac8a5",
+ "apk": "trxplayer-2.16.20.apk",
+ "sha256": "a07917d8dfcb429b69f16672a212a4ade45d71e33318c7b87b1b1e96f887b512",
  "web": {
-  "version": "2.16.19",
-  "url": "lg-2.16.19.html",
-  "sha256": "8101c86c14c6eebaa8176684ce5366f815adaacade9d15d8cf85b2a14673183c"
+  "version": "2.16.20",
+  "url": "lg-2.16.20.html",
+  "sha256": "79cbf977aab219dd188718637317fad7f939d08117ab778e64b575c06ccdadc3"
  },
  "tizen": {
-  "version": "2.16.19",
-  "url": "tizen-2.16.19.html",
-  "sha256": "6f8e672fa44dc3488e9a22005c8f8aeba8c40cfc915d19f538f8ee6cfc22c589"
+  "version": "2.16.20",
+  "url": "tizen-2.16.20.html",
+  "sha256": "e41de3a4a9415dcdc2d7dd50071e5966c1b0785266f7b4b577c7e1d37c1877d5"
  },
  "notes": [
-  "2.16.19: Startbalken füllt sich ganz, Start ohne Aufblitzen"
+  "2.16.20: Filme/Serien-Reihen hüpfen nicht mehr"
  ]
 }
