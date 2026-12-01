@@ -1,21 +1,24 @@
 {
- "version": "2.16.36",
+ "version": "2.16.40",
  "code": 21627,
- "apk": "trxplayer-2.16.36.apk",
- "sha256": "6924d0a4b018d3227b57230c078361b23a1b00e3b810965a146fd545637495ca",
+ "apk": "trxplayer-2.16.40.apk",
+ "sha256": "7fea905f90bccc0990874e6612fa6bf400818d59382674eff0f5331e2ac3f3ac",
+ "size": 2166304,
  "web": {
-  "version": "2.16.36",
-  "url": "lg-2.16.36.html",
-  "sha256": "ef4db4a78f46a9288f1a8947124c1a88861110a57ea889175d2f3f7bf0c206c9"
+  "version": "2.16.40",
+  "url": "lg-2.16.40.html",
+  "sha256": "430f5e60be6c31745d8dc7f294c2a9340d42050fea2569e2d686e3ff8fc38a63"
  },
  "tizen": {
-  "version": "2.16.36",
-  "url": "tizen-2.16.36.html",
-  "sha256": "0d12b2946ed80fe87c9e2c9d6b81dac45f6c6dc90d27d94bfd34e10d0bfae79a"
+  "version": "2.16.40",
+  "url": "tizen-2.16.40.html",
+  "sha256": "129825186a4b496bb6d259ff5a7ae67323973ed36f8e6100793b83abac93d144"
  },
  "notes": [
-  "Filmseite: Favorit und Format",
-  "TV: größere Schrift in Live-TV, Guide, Einstellungen",
-  "TV-Player: rote Leiste mit großem Punkt, gewählte Symbole wachsen"
- ]
+  "LG: schneller Weg zum laufenden Sender (in der Leiste ganz nach links)",
+  "LG: Zurück springt sofort in die Menüleiste, breitere Senderspalte",
+  "4K-Sender am Android-TV laufen ruhiger, neue Einstellung Live zurückspulen",
+  "Live-TV: Zurückspulen bleibt in der Live-Ansicht"
+ ],
+ "date": "2026-12-01T19:07:08Z"
 }
