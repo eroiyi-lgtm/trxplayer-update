@@ -1,23 +1,21 @@
 {
- "version": "2.16.41",
+ "version": "2.16.42",
  "code": 21627,
- "apk": "trxplayer-2.16.41.apk",
- "sha256": "bafd3091bc734cf75bd14c90e80cc35dcdd1a1f6ccf05a4ca80ed855109fb837",
+ "apk": "trxplayer-2.16.42.apk",
+ "sha256": "888e52a961de4476e871dfdf26cff05492f02373f2da582e6b7df05717967698",
  "size": 2170400,
  "web": {
-  "version": "2.16.41",
-  "url": "lg-2.16.41.html",
-  "sha256": "8cafea208f6f2548ad1dd87a9dffeae0879abd7a3d5a0e8fbefc2308fed750f6"
+  "version": "2.16.42",
+  "url": "lg-2.16.42.html",
+  "sha256": "0fc4bfc86fbe742099c9dc561be6db3c29544f89f496f5b83c6a6a881ebb6fa7"
  },
  "tizen": {
-  "version": "2.16.41",
-  "url": "tizen-2.16.41.html",
-  "sha256": "f56a37dc71eb804ae9635d3ec9ec8403dece1ce7c1419ef0132098c7d39108c7"
+  "version": "2.16.42",
+  "url": "tizen-2.16.42.html",
+  "sha256": "08bff79bdd3440fa1c4e3ce88e02fda0d1d7962bfabba8110625c7e2008f5c0b"
  },
  "notes": [
-  "LG/TV: Start aus dem Speicher geht direkt ins Programm, ohne Umweg",
-  "Startbild blendet schneller aus",
-  "Leistungsbericht zeigt die Startschritte"
+  "TV-Guide: Kategorien-Leiste bleibt zu, bis man noch einmal nach links drückt"
  ],
- "date": "2026-12-01T20:32:45Z"
+ "date": "2026-12-01T20:45:55Z"
 }
