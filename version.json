@@ -1,19 +1,24 @@
 {
- "version": "2.16.29",
+ "version": "2.16.31",
  "code": 21627,
- "apk": "trxplayer-2.16.29.apk",
- "sha256": "53cb234854423f4d594a591ada60d7c0562608c4351c4a074382113d1894835d",
+ "apk": "trxplayer-2.16.31.apk",
+ "sha256": "ae50fe27b1ee69a3607695154510e00658f9c1898aa5049e77d5546368084069",
  "web": {
-  "version": "2.16.29",
-  "url": "lg-2.16.29.html",
-  "sha256": "f6928941624f3c42cf17c4ceaa44e63a07d46527b83eeebab88877395994631c"
+  "version": "2.16.31",
+  "url": "lg-2.16.31.html",
+  "sha256": "102b5b17aff171a152dc45572c0a15005da560a2c809aed98516a958dbec06e4"
  },
  "tizen": {
-  "version": "2.16.29",
-  "url": "tizen-2.16.29.html",
-  "sha256": "ea0508b4630808615a6d651943d34c06aa14664bd905f96e016ba99b7ba00cb3"
+  "version": "2.16.31",
+  "url": "tizen-2.16.31.html",
+  "sha256": "f38740ecca7185e394edb2c097d608434200edd4d312d6d1148342437283fde2"
  },
  "notes": [
-  "2.16.29: flüssigeres Scrollen TV+Handy, Menü größer, Genres"
+  "Anbieter-Leiste und mehr Genres",
+  "Knöpfe weiß, Glas nur in der Menüleiste",
+  "Neue Symbole: Von vorn, Trailer-Filmband",
+  "Größere Player-Symbole",
+  "Keine Untertitel-Meldung oben, keine Glocke",
+  "Update wird beim Start sichtbar geladen"
  ]
 }
