@@ -1,22 +1,23 @@
 {
- "version": "2.16.47",
+ "version": "2.16.48",
  "code": 21627,
- "apk": "trxplayer-2.16.47.apk",
- "sha256": "f0922f618460604f0122bb4a61f9da1a910b8da4c279b5f7ae36edd17debdc24",
- "size": 2170400,
+ "apk": "trxplayer-2.16.48.apk",
+ "sha256": "38c702e8bb042e08b04935c864c3e2f5f0de04ac25d4e14717447fdf9b234472",
+ "size": 2174496,
  "web": {
-  "version": "2.16.47",
-  "url": "lg-2.16.47.html",
-  "sha256": "fb6fb4503adeae0a884dafa54487e83148504e73d7e6680b964af551d204376d"
+  "version": "2.16.48",
+  "url": "lg-2.16.48.html",
+  "sha256": "78329b77123a6fd96d0d99a43a4e7177296c893f98e78e0b04fe76b3ae077adf"
  },
  "tizen": {
-  "version": "2.16.47",
-  "url": "tizen-2.16.47.html",
-  "sha256": "ba5189dd86ba49b7166da610a8ce8cb5b4832e739195f85d0bd85e6b0640da1a"
+  "version": "2.16.48",
+  "url": "tizen-2.16.48.html",
+  "sha256": "bba81b6535fa775079ce38981d74f53f4715d48a3144ea09a0b49bf6b64fd956"
  },
  "notes": [
-  "Filme und Serien am TV: Banner als runde Karte, Menüleiste ohne Hintergrund",
-  "Größere Anbieter-Kacheln in Dunkelgrau"
+  "Menü oben am TV ohne Hintergrund, gewählter Punkt weiß",
+  "Live-TV: Zurück aus dem Vollbild landet auf dem Sender, Mini-Bild genau 16:9",
+  "Filme und Serien: größere Schrift, Bewertung auf den Postern"
  ],
- "date": "2026-12-01T22:07:16Z"
+ "date": "2026-12-01T22:24:09Z"
 }
