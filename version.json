@@ -1,24 +1,20 @@
 {
- "version": "2.16.31",
+ "version": "2.16.32",
  "code": 21627,
- "apk": "trxplayer-2.16.31.apk",
- "sha256": "ae50fe27b1ee69a3607695154510e00658f9c1898aa5049e77d5546368084069",
+ "apk": "trxplayer-2.16.32.apk",
+ "sha256": "c7ea96078dd385645fdfd1e2ab1de55189c4e7a4920f417bd0f964ac0a67ffca",
  "web": {
-  "version": "2.16.31",
-  "url": "lg-2.16.31.html",
-  "sha256": "102b5b17aff171a152dc45572c0a15005da560a2c809aed98516a958dbec06e4"
+  "version": "2.16.32",
+  "url": "lg-2.16.32.html",
+  "sha256": "2fb4705390f7a8ea231970740fa3f23d9fff6b521dd728067a0d8857ba8cc8b6"
  },
  "tizen": {
-  "version": "2.16.31",
-  "url": "tizen-2.16.31.html",
-  "sha256": "f38740ecca7185e394edb2c097d608434200edd4d312d6d1148342437283fde2"
+  "version": "2.16.32",
+  "url": "tizen-2.16.32.html",
+  "sha256": "8a5eb07479440a20163983458e10474cfa148e1d16b8abf9360304839581a374"
  },
  "notes": [
-  "Anbieter-Leiste und mehr Genres",
-  "Knöpfe weiß, Glas nur in der Menüleiste",
-  "Neue Symbole: Von vorn, Trailer-Filmband",
-  "Größere Player-Symbole",
-  "Keine Untertitel-Meldung oben, keine Glocke",
-  "Update wird beim Start sichtbar geladen"
+  "Mini-Fenster flüssig beim Ziehen",
+  "Mini-Fenster mit zwei Fingern größer/kleiner"
  ]
 }
