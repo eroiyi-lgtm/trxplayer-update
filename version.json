@@ -1,19 +1,19 @@
 {
- "version": "2.16.22",
- "code": 21617,
- "apk": "trxplayer-2.16.22.apk",
- "sha256": "5644747bbcbfefe7552f3e31fa9ecf94ae7cdd499e5e7524f6279edc2fff05e8",
+ "version": "2.16.25",
+ "code": 21625,
+ "apk": "trxplayer-2.16.25.apk",
+ "sha256": "545ef877aa2bc2631450f101417ac9b954bee672d1ea45d308d91d92af187b35",
  "web": {
-  "version": "2.16.22",
-  "url": "lg-2.16.22.html",
-  "sha256": "723d0e4cc3bac49df69c68b9651a6b50eba9491e1b1df99bf16422d1fec6e65e"
+  "version": "2.16.25",
+  "url": "lg-2.16.25.html",
+  "sha256": "4264f53b3004f91b8cd905ad7c762e29c1d8165be4204fe422b0fd7810423a39"
  },
  "tizen": {
-  "version": "2.16.22",
-  "url": "tizen-2.16.22.html",
-  "sha256": "8859515bcc4b9bc7cd17c4550d4c444721d2ae4180cebdb7f5ee155e6102fed0"
+  "version": "2.16.25",
+  "url": "tizen-2.16.25.html",
+  "sha256": "17a092188ff7a0c17050ea56128e7ec4129d241b34276e69f4c9702cef61170a"
  },
  "notes": [
-  "2.16.22: Banner am TV schärfer"
+  "2.16.25: Leistungsbericht und Diagnose, keine leeren Kacheln, Profilname, Handy-Banner"
  ]
 }
