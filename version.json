@@ -1,21 +1,21 @@
 {
- "version": "2.16.42",
+ "version": "2.16.43",
  "code": 21627,
- "apk": "trxplayer-2.16.42.apk",
- "sha256": "888e52a961de4476e871dfdf26cff05492f02373f2da582e6b7df05717967698",
+ "apk": "trxplayer-2.16.43.apk",
+ "sha256": "f361a7b7b2e4d257b99706a6997ecc0ce3e8f309dc8fa4c715b6d19b4790be43",
  "size": 2170400,
  "web": {
-  "version": "2.16.42",
-  "url": "lg-2.16.42.html",
-  "sha256": "0fc4bfc86fbe742099c9dc561be6db3c29544f89f496f5b83c6a6a881ebb6fa7"
+  "version": "2.16.43",
+  "url": "lg-2.16.43.html",
+  "sha256": "9b5778c600fd8a703e60cbc607397736455f6b6eb41244b1b7f8f11ae43c75a8"
  },
  "tizen": {
-  "version": "2.16.42",
-  "url": "tizen-2.16.42.html",
-  "sha256": "08bff79bdd3440fa1c4e3ce88e02fda0d1d7962bfabba8110625c7e2008f5c0b"
+  "version": "2.16.43",
+  "url": "tizen-2.16.43.html",
+  "sha256": "23a9b91bcb75dfaddcf6d8164b11779394baa4e852b6f6bdd7a06c1168bf23f6"
  },
  "notes": [
-  "TV-Guide: Kategorien-Leiste bleibt zu, bis man noch einmal nach links drückt"
+  "Filme/Serien am TV: 5 größere Poster pro Reihe"
  ],
- "date": "2026-12-01T20:45:55Z"
+ "date": "2026-12-01T20:56:20Z"
 }
