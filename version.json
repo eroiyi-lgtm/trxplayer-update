@@ -1,20 +1,20 @@
 {
- "version": "2.16.32",
+ "version": "2.16.33",
  "code": 21627,
- "apk": "trxplayer-2.16.32.apk",
- "sha256": "c7ea96078dd385645fdfd1e2ab1de55189c4e7a4920f417bd0f964ac0a67ffca",
+ "apk": "trxplayer-2.16.33.apk",
+ "sha256": "01cac7f1d1fe98ba3a850e895eff2835a54ac95e32dffba15ad7cbfbcee709c8",
  "web": {
-  "version": "2.16.32",
-  "url": "lg-2.16.32.html",
-  "sha256": "2fb4705390f7a8ea231970740fa3f23d9fff6b521dd728067a0d8857ba8cc8b6"
+  "version": "2.16.33",
+  "url": "lg-2.16.33.html",
+  "sha256": "86b64c99957be7e5b44920795fd3df50adb751e9f0e91957aa8278c0b7e69ab6"
  },
  "tizen": {
-  "version": "2.16.32",
-  "url": "tizen-2.16.32.html",
-  "sha256": "8a5eb07479440a20163983458e10474cfa148e1d16b8abf9360304839581a374"
+  "version": "2.16.33",
+  "url": "tizen-2.16.33.html",
+  "sha256": "2dccac0f95797964c785038a52a1236894911fddcf3cb882640da2d7b7d41f1f"
  },
  "notes": [
-  "Mini-Fenster flüssig beim Ziehen",
-  "Mini-Fenster mit zwei Fingern größer/kleiner"
+  "Filmseite am TV: runde Knöpfe, Wort unter dem gewählten Knopf",
+  "Neues Zeichen für Von vorn"
  ]
 }
