@@ -1,19 +1,19 @@
 {
- "version": "2.16.21",
+ "version": "2.16.22",
  "code": 21617,
- "apk": "trxplayer-2.16.21.apk",
- "sha256": "30eb71d8e55e96c77125bda3be3320d75b2a9ac56ed9d4a0972a5706a3169906",
+ "apk": "trxplayer-2.16.22.apk",
+ "sha256": "5644747bbcbfefe7552f3e31fa9ecf94ae7cdd499e5e7524f6279edc2fff05e8",
  "web": {
-  "version": "2.16.21",
-  "url": "lg-2.16.21.html",
-  "sha256": "1453cf871d1be3e61bf95ffe8dba855f5d2763a619bb47a6f4a96e8634443b2d"
+  "version": "2.16.22",
+  "url": "lg-2.16.22.html",
+  "sha256": "723d0e4cc3bac49df69c68b9651a6b50eba9491e1b1df99bf16422d1fec6e65e"
  },
  "tizen": {
-  "version": "2.16.21",
-  "url": "tizen-2.16.21.html",
-  "sha256": "aa3ffe56736f9a55fe9c4042ace601777582d66a19bb951bc44d14785dae789f"
+  "version": "2.16.22",
+  "url": "tizen-2.16.22.html",
+  "sha256": "8859515bcc4b9bc7cd17c4550d4c444721d2ae4180cebdb7f5ee155e6102fed0"
  },
  "notes": [
-  "2.16.21: neue Einstellungen, Ladebildschirm grün, Banner wechselt von selbst"
+  "2.16.22: Banner am TV schärfer"
  ]
 }
