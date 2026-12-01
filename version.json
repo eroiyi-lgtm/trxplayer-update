@@ -1,19 +1,19 @@
 {
- "version": "2.16.26",
- "code": 21625,
- "apk": "trxplayer-2.16.26.apk",
- "sha256": "100c6a4146a34abc2d3bd55c2e4df99fcf36fa1dce838ffdfc48b0c340afcf0c",
+ "version": "2.16.27",
+ "code": 21627,
+ "apk": "trxplayer-2.16.27.apk",
+ "sha256": "e1c10feb895fd877d7f55bd939f09d1ed48071dabbaf69ab3e522de5b474f6c2",
  "web": {
-  "version": "2.16.26",
-  "url": "lg-2.16.26.html",
-  "sha256": "5a1df60e2628af04b6ae5e01b936a2dc9867c4ee4c16aa15fb188a551ae37c59"
+  "version": "2.16.27",
+  "url": "lg-2.16.27.html",
+  "sha256": "7c638268592579b866410c26a81c984235625542537dbd8a2fa6f0df6d0e9015"
  },
  "tizen": {
-  "version": "2.16.26",
-  "url": "tizen-2.16.26.html",
-  "sha256": "cf7256b6d22722a7409f120705aebd4ce8cd774c26c22f2d8e7c6ce8091a9935"
+  "version": "2.16.27",
+  "url": "tizen-2.16.27.html",
+  "sha256": "0c2c8b27d79dc1a4867948b8a3dc5af44854d85030fc38c0280074e65373ced9"
  },
  "notes": [
-  "2.16.26: Stöbern am Handy flüssiger, Kopf überlagert nicht mehr"
+  "2.16.27: Eingefrorenes Bild erkennen, Ersatz-Server, Tonspur je Sender, EPG-Verschiebung je Playlist, Puffer-Profile, Absturzschutz"
  ]
 }
