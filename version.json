@@ -1,21 +1,22 @@
 {
- "version": "2.16.45",
+ "version": "2.16.46",
  "code": 21627,
- "apk": "trxplayer-2.16.45.apk",
- "sha256": "7d656f727dd9c2c0b6138d046363c0b846e930a0be04f2ab19064ae67be33026",
+ "apk": "trxplayer-2.16.46.apk",
+ "sha256": "fc51a5c762a9e316b7278fd0a26a81992a12762baed17f12881b84f6b1b76989",
  "size": 2170400,
  "web": {
-  "version": "2.16.45",
-  "url": "lg-2.16.45.html",
-  "sha256": "3ad49a204c909306ea0a3e2cb3b70e12a9665e8eef44b5bc49e825ef7726e9f9"
+  "version": "2.16.46",
+  "url": "lg-2.16.46.html",
+  "sha256": "24398774502ad58737a72692e6187cdbb65cad0295989a8f7ac1fedc8b1b7a17"
  },
  "tizen": {
-  "version": "2.16.45",
-  "url": "tizen-2.16.45.html",
-  "sha256": "c969921ea99bda2f5fc71be9746513a6804fa3cf9a4b4f949af066dc2dc38afc"
+  "version": "2.16.46",
+  "url": "tizen-2.16.46.html",
+  "sha256": "6f9b81077f003035d8ca9f8a480e2fab74f458744ec350171af6c15876611399"
  },
  "notes": [
-  "Filme/Serien am TV: größere Poster in den Reihen"
+  "Kategorien-Leiste bei Filme und Serien klappt wie im Live-TV von selbst auf und zu",
+  "Top 10 am TV größer, Plus im Banner mit der Fernbedienung erreichbar"
  ],
- "date": "2026-12-01T21:22:21Z"
+ "date": "2026-12-01T21:32:40Z"
 }
