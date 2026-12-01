@@ -1,23 +1,22 @@
 {
- "version": "2.16.48",
+ "version": "2.16.50",
  "code": 21627,
- "apk": "trxplayer-2.16.48.apk",
- "sha256": "38c702e8bb042e08b04935c864c3e2f5f0de04ac25d4e14717447fdf9b234472",
+ "apk": "trxplayer-2.16.50.apk",
+ "sha256": "65cbe13d3075dcbcae6f7ca9da66df9462e145b7566ad3c71df5e23ccb4878b5",
  "size": 2174496,
  "web": {
-  "version": "2.16.48",
-  "url": "lg-2.16.48.html",
-  "sha256": "78329b77123a6fd96d0d99a43a4e7177296c893f98e78e0b04fe76b3ae077adf"
+  "version": "2.16.50",
+  "url": "lg-2.16.50.html",
+  "sha256": "ee8d0c612d964dfdf8432b4cd176d8ce92f334df96568fd2dd17d6723698471c"
  },
  "tizen": {
-  "version": "2.16.48",
-  "url": "tizen-2.16.48.html",
-  "sha256": "bba81b6535fa775079ce38981d74f53f4715d48a3144ea09a0b49bf6b64fd956"
+  "version": "2.16.50",
+  "url": "tizen-2.16.50.html",
+  "sha256": "153bf3920c8713675ffb2e0361ca6404c7b43b012961e992c21dc86a4ebf6be7"
  },
  "notes": [
-  "Menü oben am TV ohne Hintergrund, gewählter Punkt weiß",
-  "Live-TV: Zurück aus dem Vollbild landet auf dem Sender, Mini-Bild genau 16:9",
-  "Filme und Serien: größere Schrift, Bewertung auf den Postern"
+  "Filme und Serien am TV: Banner füllt fast den Bildschirm, blaugrauer Hintergrund",
+  "Länder links in der Menüzeile, feiner Rand um das Banner"
  ],
- "date": "2026-12-01T22:24:09Z"
+ "date": "2026-12-01T22:45:55Z"
 }
