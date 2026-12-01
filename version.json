@@ -1,23 +1,21 @@
 {
- "version": "2.16.44",
+ "version": "2.16.45",
  "code": 21627,
- "apk": "trxplayer-2.16.44.apk",
- "sha256": "85fdd98716483514e21040e4f3249a1215faf607bf63817ed087daec133594d7",
+ "apk": "trxplayer-2.16.45.apk",
+ "sha256": "7d656f727dd9c2c0b6138d046363c0b846e930a0be04f2ab19064ae67be33026",
  "size": 2170400,
  "web": {
-  "version": "2.16.44",
-  "url": "lg-2.16.44.html",
-  "sha256": "ba590ee88a74d36a2eef5e989019a32ca82574dab13ccc0906ad99bfec0983ad"
+  "version": "2.16.45",
+  "url": "lg-2.16.45.html",
+  "sha256": "3ad49a204c909306ea0a3e2cb3b70e12a9665e8eef44b5bc49e825ef7726e9f9"
  },
  "tizen": {
-  "version": "2.16.44",
-  "url": "tizen-2.16.44.html",
-  "sha256": "4605be2942a41cba0807c1463a9636f39cb35888d5a1f5248215140f64f426b8"
+  "version": "2.16.45",
+  "url": "tizen-2.16.45.html",
+  "sha256": "c969921ea99bda2f5fc71be9746513a6804fa3cf9a4b4f949af066dc2dc38afc"
  },
  "notes": [
-  "Filme/Serien am TV: keine Anbieter-Ordner-Reihen mehr unter den Genres",
-  "Anbieter-Leiste erkennt mehr Dienste, weitere Ordner als Kacheln",
-  "Kategorien-Leiste: weißer Balken links, Links öffnet sie"
+  "Filme/Serien am TV: größere Poster in den Reihen"
  ],
- "date": "2026-12-01T21:13:54Z"
+ "date": "2026-12-01T21:22:21Z"
 }
