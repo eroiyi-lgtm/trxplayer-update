@@ -1,19 +1,19 @@
 {
- "version": "2.16.17",
+ "version": "2.16.19",
  "code": 21617,
- "apk": "trxplayer-2.16.17.apk",
- "sha256": "26894af22ad88dcf4791a8c2b05b103f13efbd5be7140d85b050e29b48ef464f",
+ "apk": "trxplayer-2.16.19.apk",
+ "sha256": "62582f1dd74e23deb388d869e410d1b1a5589ded395d9671f0bb9e44478ac8a5",
  "web": {
-  "version": "2.16.17",
-  "url": "lg-2.16.17.html",
-  "sha256": "32468f026c64ed9f680ea917dbc24875e44809474fc12bd4c545a69a293a2d22"
+  "version": "2.16.19",
+  "url": "lg-2.16.19.html",
+  "sha256": "8101c86c14c6eebaa8176684ce5366f815adaacade9d15d8cf85b2a14673183c"
  },
  "tizen": {
-  "version": "2.16.17",
-  "url": "tizen-2.16.17.html",
-  "sha256": "cebb888e5ee974aaf79f673f83a4680a5792b4464bd09089f5b24825c67cf80b"
+  "version": "2.16.19",
+  "url": "tizen-2.16.19.html",
+  "sha256": "6f8e672fa44dc3488e9a22005c8f8aeba8c40cfc915d19f538f8ee6cfc22c589"
  },
  "notes": [
-  "2.16.17: Player stabil – weniger Buffering (Live+Filme, Android), LG Live über webOS-Player, Stream-Info Bild/Decoder"
+  "2.16.19: Startbalken füllt sich ganz, Start ohne Aufblitzen"
  ]
 }
