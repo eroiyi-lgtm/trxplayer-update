@@ -1,24 +1,23 @@
 {
- "version": "2.16.40",
+ "version": "2.16.41",
  "code": 21627,
- "apk": "trxplayer-2.16.40.apk",
- "sha256": "7fea905f90bccc0990874e6612fa6bf400818d59382674eff0f5331e2ac3f3ac",
- "size": 2166304,
+ "apk": "trxplayer-2.16.41.apk",
+ "sha256": "bafd3091bc734cf75bd14c90e80cc35dcdd1a1f6ccf05a4ca80ed855109fb837",
+ "size": 2170400,
  "web": {
-  "version": "2.16.40",
-  "url": "lg-2.16.40.html",
-  "sha256": "430f5e60be6c31745d8dc7f294c2a9340d42050fea2569e2d686e3ff8fc38a63"
+  "version": "2.16.41",
+  "url": "lg-2.16.41.html",
+  "sha256": "8cafea208f6f2548ad1dd87a9dffeae0879abd7a3d5a0e8fbefc2308fed750f6"
  },
  "tizen": {
-  "version": "2.16.40",
-  "url": "tizen-2.16.40.html",
-  "sha256": "129825186a4b496bb6d259ff5a7ae67323973ed36f8e6100793b83abac93d144"
+  "version": "2.16.41",
+  "url": "tizen-2.16.41.html",
+  "sha256": "f56a37dc71eb804ae9635d3ec9ec8403dece1ce7c1419ef0132098c7d39108c7"
  },
  "notes": [
-  "LG: schneller Weg zum laufenden Sender (in der Leiste ganz nach links)",
-  "LG: Zurück springt sofort in die Menüleiste, breitere Senderspalte",
-  "4K-Sender am Android-TV laufen ruhiger, neue Einstellung Live zurückspulen",
-  "Live-TV: Zurückspulen bleibt in der Live-Ansicht"
+  "LG/TV: Start aus dem Speicher geht direkt ins Programm, ohne Umweg",
+  "Startbild blendet schneller aus",
+  "Leistungsbericht zeigt die Startschritte"
  ],
- "date": "2026-12-01T19:07:08Z"
+ "date": "2026-12-01T20:32:45Z"
 }
