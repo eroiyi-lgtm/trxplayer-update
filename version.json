@@ -1,19 +1,19 @@
 {
- "version": "2.16.20",
+ "version": "2.16.21",
  "code": 21617,
- "apk": "trxplayer-2.16.20.apk",
- "sha256": "a07917d8dfcb429b69f16672a212a4ade45d71e33318c7b87b1b1e96f887b512",
+ "apk": "trxplayer-2.16.21.apk",
+ "sha256": "30eb71d8e55e96c77125bda3be3320d75b2a9ac56ed9d4a0972a5706a3169906",
  "web": {
-  "version": "2.16.20",
-  "url": "lg-2.16.20.html",
-  "sha256": "79cbf977aab219dd188718637317fad7f939d08117ab778e64b575c06ccdadc3"
+  "version": "2.16.21",
+  "url": "lg-2.16.21.html",
+  "sha256": "1453cf871d1be3e61bf95ffe8dba855f5d2763a619bb47a6f4a96e8634443b2d"
  },
  "tizen": {
-  "version": "2.16.20",
-  "url": "tizen-2.16.20.html",
-  "sha256": "e41de3a4a9415dcdc2d7dd50071e5966c1b0785266f7b4b577c7e1d37c1877d5"
+  "version": "2.16.21",
+  "url": "tizen-2.16.21.html",
+  "sha256": "aa3ffe56736f9a55fe9c4042ace601777582d66a19bb951bc44d14785dae789f"
  },
  "notes": [
-  "2.16.20: Filme/Serien-Reihen hüpfen nicht mehr"
+  "2.16.21: neue Einstellungen, Ladebildschirm grün, Banner wechselt von selbst"
  ]
 }
