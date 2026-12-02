@@ -17,7 +17,7 @@
   "notes": [
     "TV-Programm: Zeichen für Zurückspulen neben dem Logo, Hinweis Grüne Taste: Favorit"
   ],
-  "date": "2026-12-02T19:29:32Z",
+  "date": "2026-12-02T19:30:01Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.58.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.59.apk",
-      "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
+      "apk": "trxplayer-2.16.60.apk",
+      "sha256": "05c091edee97e5da6ad141e5fb81a0a66a513a3732604885c48c4733c894d529",
       "code": 21627,
       "web": {
-        "version": "2.16.59",
-        "url": "atv-2.16.59.html",
-        "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
+        "version": "2.16.60",
+        "url": "atv-2.16.60.html",
+        "sha256": "1c1571e4aa06c723dccf5eb19adfbd911f5ced264fc66aca4eb99d5b918d0062"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.59.apk",
-      "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
+      "apk": "trxplayer-2.16.60.apk",
+      "sha256": "05c091edee97e5da6ad141e5fb81a0a66a513a3732604885c48c4733c894d529",
       "code": 21627,
       "web": {
-        "version": "2.16.59",
-        "url": "atv-2.16.59.html",
-        "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
+        "version": "2.16.60",
+        "url": "atv-2.16.60.html",
+        "sha256": "1c1571e4aa06c723dccf5eb19adfbd911f5ced264fc66aca4eb99d5b918d0062"
       }
     }
   }
