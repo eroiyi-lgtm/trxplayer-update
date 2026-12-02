@@ -1,53 +1,53 @@
 {
- "version": "2.16.51",
- "code": 21627,
- "apk": "trxplayer-2.16.51.apk",
- "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
- "size": 2174496,
- "web": {
-  "version": "2.16.59",
-  "url": "lg-2.16.59.html",
-  "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
- },
- "tizen": {
   "version": "2.16.51",
-  "url": "tizen-2.16.51.html",
-  "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
- },
- "notes": [
-  "Sport am TV: Sender anklicken spielt sofort ab"
- ],
- "date": "2026-12-02T19:01:57Z",
- "pkgs": {
-  "mobile": {
-   "apk": "trxplayer-2.16.58.apk",
-   "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
-   "code": 21627,
-   "web": {
-    "version": "2.16.58",
-    "url": "handy-2.16.58.html",
-    "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
-   }
+  "code": 21627,
+  "apk": "trxplayer-2.16.51.apk",
+  "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
+  "size": 2174496,
+  "web": {
+    "version": "2.16.60",
+    "url": "lg-2.16.60.html",
+    "sha256": "1c1571e4aa06c723dccf5eb19adfbd911f5ced264fc66aca4eb99d5b918d0062"
   },
-  "tv": {
-   "apk": "trxplayer-2.16.59.apk",
-   "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
-   "code": 21627,
-   "web": {
-    "version": "2.16.59",
-    "url": "atv-2.16.59.html",
-    "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
-   }
+  "tizen": {
+    "version": "2.16.51",
+    "url": "tizen-2.16.51.html",
+    "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
-  "fire": {
-   "apk": "trxplayer-2.16.59.apk",
-   "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
-   "code": 21627,
-   "web": {
-    "version": "2.16.59",
-    "url": "atv-2.16.59.html",
-    "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
-   }
+  "notes": [
+    "TV-Programm: Zeichen für Zurückspulen neben dem Logo, Hinweis Grüne Taste: Favorit"
+  ],
+  "date": "2026-12-02T19:29:32Z",
+  "pkgs": {
+    "mobile": {
+      "apk": "trxplayer-2.16.58.apk",
+      "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
+      "code": 21627,
+      "web": {
+        "version": "2.16.58",
+        "url": "handy-2.16.58.html",
+        "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
+      }
+    },
+    "tv": {
+      "apk": "trxplayer-2.16.59.apk",
+      "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
+      "code": 21627,
+      "web": {
+        "version": "2.16.59",
+        "url": "atv-2.16.59.html",
+        "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
+      }
+    },
+    "fire": {
+      "apk": "trxplayer-2.16.59.apk",
+      "sha256": "eee7aedc445f487e8397763f134b9b69bfeb11cb609e7c5e4a67b5961ddeca58",
+      "code": 21627,
+      "web": {
+        "version": "2.16.59",
+        "url": "atv-2.16.59.html",
+        "sha256": "1649d9fccc446eecb9d8a3803e56308b9acd975f3560d91150e90971edbfa6a3"
+      }
+    }
   }
- }
 }
