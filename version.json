@@ -5,9 +5,9 @@
  "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
  "size": 2174496,
  "web": {
-  "version": "2.16.51",
-  "url": "lg-2.16.51.html",
-  "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
+  "version": "2.16.57",
+  "url": "lg-2.16.57.html",
+  "sha256": "c139155ab0b13521f1204ed78595c6617b9c0e13cfee81f34b0bbdbc7eae89c8"
  },
  "tizen": {
   "version": "2.16.51",
@@ -15,9 +15,9 @@
   "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
  },
  "notes": [
-  "Filme und Serien am TV: Titel und Knöpfe im Banner gleiten beim Bildwechsel sanft ein"
+  "Banner bei Filme und Serien zeigt nur Neuerscheinungen"
  ],
- "date": "2026-12-02T06:12:24Z",
+ "date": "2026-12-02T06:12:49Z",
  "pkgs": {
   "mobile": {
    "apk": "trxplayer-2.16.57.apk",
@@ -27,6 +27,26 @@
     "version": "2.16.57",
     "url": "handy-2.16.57.html",
     "sha256": "c139155ab0b13521f1204ed78595c6617b9c0e13cfee81f34b0bbdbc7eae89c8"
+   }
+  },
+  "tv": {
+   "apk": "trxplayer-2.16.51.apk",
+   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
+   "code": 21627,
+   "web": {
+    "version": "2.16.51",
+    "url": "lg-2.16.51.html",
+    "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
+   }
+  },
+  "fire": {
+   "apk": "trxplayer-2.16.51.apk",
+   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
+   "code": 21627,
+   "web": {
+    "version": "2.16.51",
+    "url": "lg-2.16.51.html",
+    "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
    }
   }
  }
