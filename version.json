@@ -17,7 +17,7 @@
   "notes": [
     "Vollbild-Menü am TV: Knöpfe links und rechts verteilt, rotes LIVE-Schild"
   ],
-  "date": "2026-12-02T21:05:21Z",
+  "date": "2026-12-02T21:57:16Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.58.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.61.apk",
-      "sha256": "3642cab576b5dc538fd59be3aac48eb19d6b2cf40d8e835476d41eaaab7b54be",
+      "apk": "trxplayer-2.16.62.apk",
+      "sha256": "041ea396fb61641f6e93b092b33e9a3a9bc486d2b1f105e20ad36f0eaa64820a",
       "code": 21627,
       "web": {
-        "version": "2.16.61",
-        "url": "atv-2.16.61.html",
-        "sha256": "a86d367b870c55783795f6c0ad0c76ac401ce1533cb5a8b82da3e94169290de0"
+        "version": "2.16.62",
+        "url": "atv-2.16.62.html",
+        "sha256": "a7c120843812792fe5a6ee3426497fc2bf5a967c131f10449f194e78847e4fa7"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.61.apk",
-      "sha256": "3642cab576b5dc538fd59be3aac48eb19d6b2cf40d8e835476d41eaaab7b54be",
+      "apk": "trxplayer-2.16.62.apk",
+      "sha256": "041ea396fb61641f6e93b092b33e9a3a9bc486d2b1f105e20ad36f0eaa64820a",
       "code": 21627,
       "web": {
-        "version": "2.16.61",
-        "url": "atv-2.16.61.html",
-        "sha256": "a86d367b870c55783795f6c0ad0c76ac401ce1533cb5a8b82da3e94169290de0"
+        "version": "2.16.62",
+        "url": "atv-2.16.62.html",
+        "sha256": "a7c120843812792fe5a6ee3426497fc2bf5a967c131f10449f194e78847e4fa7"
       }
     }
   }
