@@ -17,5 +17,17 @@
  "notes": [
   "Filme und Serien am TV: Titel und Knöpfe im Banner gleiten beim Bildwechsel sanft ein"
  ],
- "date": "2026-12-01T22:47:40Z"
+ "date": "2026-12-02T04:40:46Z",
+ "pkgs": {
+  "mobile": {
+   "apk": "trxplayer-2.16.52.apk",
+   "sha256": "92d0ccf205cce1e13723c911c300ee7fc12eda5fb179f1fa3b85e125c6ea0ef4",
+   "code": 21627,
+   "web": {
+    "version": "2.16.52",
+    "url": "handy-2.16.52.html",
+    "sha256": "45bf010bf726692efce63149c7e3a3e3f171883e6d4c34e88ab0276c29be1c1b"
+   }
+  }
+ }
 }
