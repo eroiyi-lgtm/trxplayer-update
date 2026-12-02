@@ -17,16 +17,16 @@
  "notes": [
   "Banner bei Filme und Serien zeigt nur Neuerscheinungen"
  ],
- "date": "2026-12-02T06:12:49Z",
+ "date": "2026-12-02T09:05:50Z",
  "pkgs": {
   "mobile": {
-   "apk": "trxplayer-2.16.57.apk",
-   "sha256": "9e5748316cc28164993ecd2c19f2598f853a441cbaec1ff87d2acf6532e3a5ba",
+   "apk": "trxplayer-2.16.58.apk",
+   "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
    "code": 21627,
    "web": {
-    "version": "2.16.57",
-    "url": "handy-2.16.57.html",
-    "sha256": "c139155ab0b13521f1204ed78595c6617b9c0e13cfee81f34b0bbdbc7eae89c8"
+    "version": "2.16.58",
+    "url": "handy-2.16.58.html",
+    "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
    }
   },
   "tv": {
