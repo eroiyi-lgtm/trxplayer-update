@@ -17,7 +17,7 @@
  "notes": [
   "Banner bei Filme und Serien zeigt nur Neuerscheinungen"
  ],
- "date": "2026-12-02T09:05:50Z",
+ "date": "2026-12-02T09:06:16Z",
  "pkgs": {
   "mobile": {
    "apk": "trxplayer-2.16.58.apk",
@@ -30,23 +30,23 @@
    }
   },
   "tv": {
-   "apk": "trxplayer-2.16.51.apk",
-   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
+   "apk": "trxplayer-2.16.58.apk",
+   "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
    "code": 21627,
    "web": {
-    "version": "2.16.51",
-    "url": "lg-2.16.51.html",
-    "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
+    "version": "2.16.58",
+    "url": "atv-2.16.58.html",
+    "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
    }
   },
   "fire": {
-   "apk": "trxplayer-2.16.51.apk",
-   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
+   "apk": "trxplayer-2.16.58.apk",
+   "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
    "code": 21627,
    "web": {
-    "version": "2.16.51",
-    "url": "lg-2.16.51.html",
-    "sha256": "3f60a16f052be9b07688a3c9d5b16d4b7f0f9f6c3fab3346b954c0c59362f785"
+    "version": "2.16.58",
+    "url": "atv-2.16.58.html",
+    "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
    }
   }
  }
