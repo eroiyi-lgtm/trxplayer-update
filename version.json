@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.60",
-    "url": "lg-2.16.60.html",
-    "sha256": "1c1571e4aa06c723dccf5eb19adfbd911f5ced264fc66aca4eb99d5b918d0062"
+    "version": "2.16.61",
+    "url": "lg-2.16.61.html",
+    "sha256": "a86d367b870c55783795f6c0ad0c76ac401ce1533cb5a8b82da3e94169290de0"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "TV-Programm: Zeichen für Zurückspulen neben dem Logo, Hinweis Grüne Taste: Favorit"
+    "Vollbild-Menü am TV: Knöpfe links und rechts verteilt, rotes LIVE-Schild"
   ],
-  "date": "2026-12-02T19:30:01Z",
+  "date": "2026-12-02T21:04:47Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.58.apk",
