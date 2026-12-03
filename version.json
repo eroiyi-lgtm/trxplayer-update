@@ -17,16 +17,16 @@
   "notes": [
     "Neue Start-Animation: Logo mit Bilder-Slider"
   ],
-  "date": "2026-12-03T08:14:54Z",
+  "date": "2026-12-03T08:15:08Z",
   "pkgs": {
     "mobile": {
-      "apk": "trxplayer-2.16.58.apk",
-      "sha256": "ad744387d81686ac7e195c3561660f9119c42162f99963dec89fc56845987455",
+      "apk": "trxplayer-2.16.64.apk",
+      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
       "code": 21627,
       "web": {
-        "version": "2.16.58",
-        "url": "handy-2.16.58.html",
-        "sha256": "8cf1b878a7074f34be97b84f427dfd73ee22806313c020ada582ffa90e403c6b"
+        "version": "2.16.64",
+        "url": "handy-2.16.64.html",
+        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
       }
     },
     "tv": {
