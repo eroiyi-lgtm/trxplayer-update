@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.64",
-    "url": "lg-2.16.64.html",
-    "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
+    "version": "2.16.66",
+    "url": "lg-2.16.66.html",
+    "sha256": "c3a4a786be926809e83a7930349332f6d02a01cbf46ca22e0214e67f1e113263"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Neue Start-Animation: Logo mit Bilder-Slider"
+    "Fernseher per QR-Code mit dem Handy einrichten"
   ],
-  "date": "2026-12-03T08:15:08Z",
+  "date": "2026-12-03T08:38:40Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.64.apk",
