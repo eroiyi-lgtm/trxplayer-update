@@ -17,16 +17,16 @@
   "notes": [
     "Flaggen in der Länder-Auswahl"
   ],
-  "date": "2026-12-03T10:09:49Z",
+  "date": "2026-12-03T10:10:05Z",
   "pkgs": {
     "mobile": {
-      "apk": "trxplayer-2.16.64.apk",
-      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
+      "apk": "trxplayer-2.16.67.apk",
+      "sha256": "29ea4d4e6724ded3c23e64fb428a0552dd7e90960b98ec6235f5389da3938fb5",
       "code": 21627,
       "web": {
-        "version": "2.16.64",
-        "url": "handy-2.16.64.html",
-        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
+        "version": "2.16.67",
+        "url": "handy-2.16.67.html",
+        "sha256": "5fb0ec6a3e7a3b87e428c55bf6a81be89e1c2f01de66b7fa9e50488479d45586"
       }
     },
     "tv": {
