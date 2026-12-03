@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.76",
-    "url": "lg-2.16.76.html",
-    "sha256": "f7277fc03a244ef9c608e3c89f890bfcadfed2846c19eb9167b0f961bdfcd998"
+    "version": "2.16.77",
+    "url": "lg-2.16.77.html",
+    "sha256": "c64278675bff893b6373875613d0986243fb571b1b486bcc615b8d9454e66052"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Ein Zurück aus dem Vollbild führt auf den Sender, Menü fährt von oben herein, Programm-Spalte rechts"
+    "Sender und Gruppe bleiben weiß, Menü erst beim dritten Zurück"
   ],
-  "date": "2026-12-03T18:42:22Z",
+  "date": "2026-12-03T19:05:36Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.67.apk",
