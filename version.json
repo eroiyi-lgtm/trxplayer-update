@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.69",
-    "url": "lg-2.16.69.html",
-    "sha256": "3e56f29f44e69460ac1947ca6c7b7a98063c88e4acd08915716ef800ffdc3a32"
+    "version": "2.16.70",
+    "url": "lg-2.16.70.html",
+    "sha256": "125aca3347565330164022f5a3c9909b04f2ac94d58957dfe1c03dc485eba0fb"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Senderliste mit Leiste links: Alle, Favoriten, Gruppen, Land"
+    "Qualitäts-Zeichen und Replay-Tage hinter dem Sendernamen"
   ],
-  "date": "2026-12-03T17:18:40Z",
+  "date": "2026-12-03T17:27:34Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.67.apk",
