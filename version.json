@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.72",
-    "url": "lg-2.16.72.html",
-    "sha256": "d5636e3350db61bb1693309f1d62bfd45e5467a23483bb928fb3a40c50f7d919"
+    "version": "2.16.73",
+    "url": "lg-2.16.73.html",
+    "sha256": "1c6e84cb7769c3378695319091b7366b3d94a13e94a80c0dc768f9089c1f6778"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Ein Zurück aus dem Vollbild, Programm besser lesbar, sofort zurückspulen im Live-TV"
+    "Qualitäts-Menü zeigt Replay-Tage je Fassung"
   ],
-  "date": "2026-12-03T17:53:00Z",
+  "date": "2026-12-03T17:58:18Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.67.apk",
