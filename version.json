@@ -17,7 +17,7 @@
   "notes": [
     "Neue Start-Animation: Logo mit Bilder-Slider"
   ],
-  "date": "2026-12-03T08:14:24Z",
+  "date": "2026-12-03T08:14:54Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.58.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.63.apk",
-      "sha256": "715a579efed6539b380cbe1a5bbff2a2df92910c1c92f1b610d044bd5a67a868",
+      "apk": "trxplayer-2.16.64.apk",
+      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
       "code": 21627,
       "web": {
-        "version": "2.16.63",
-        "url": "atv-2.16.63.html",
-        "sha256": "ab4f651ddbab9cc86b46f52d85b1f65ce2b69e25f82b7a373412d115b4be7f70"
+        "version": "2.16.64",
+        "url": "atv-2.16.64.html",
+        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.63.apk",
-      "sha256": "715a579efed6539b380cbe1a5bbff2a2df92910c1c92f1b610d044bd5a67a868",
+      "apk": "trxplayer-2.16.64.apk",
+      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
       "code": 21627,
       "web": {
-        "version": "2.16.63",
-        "url": "atv-2.16.63.html",
-        "sha256": "ab4f651ddbab9cc86b46f52d85b1f65ce2b69e25f82b7a373412d115b4be7f70"
+        "version": "2.16.64",
+        "url": "atv-2.16.64.html",
+        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
       }
     }
   }
