@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.67",
-    "url": "lg-2.16.67.html",
-    "sha256": "5fb0ec6a3e7a3b87e428c55bf6a81be89e1c2f01de66b7fa9e50488479d45586"
+    "version": "2.16.68",
+    "url": "lg-2.16.68.html",
+    "sha256": "e111e14dcf33b95c17377f9839c1ae88515438cd0c7fb792306c82d358e9169e"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Flaggen in der Länder-Auswahl"
+    "Schmale Senderliste im Vollbild, Fassung auf Postern"
   ],
-  "date": "2026-12-03T10:10:05Z",
+  "date": "2026-12-03T15:48:16Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.67.apk",
