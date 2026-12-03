@@ -17,7 +17,7 @@
   "notes": [
     "Fernseher per QR-Code mit dem Handy einrichten"
   ],
-  "date": "2026-12-03T08:38:40Z",
+  "date": "2026-12-03T08:38:59Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.64.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.64.apk",
-      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
+      "apk": "trxplayer-2.16.66.apk",
+      "sha256": "dc34d81b83f671aaa2577d7511d033bd5f854aab4231db56ba51764943d8cfc9",
       "code": 21627,
       "web": {
-        "version": "2.16.64",
-        "url": "atv-2.16.64.html",
-        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
+        "version": "2.16.66",
+        "url": "atv-2.16.66.html",
+        "sha256": "c3a4a786be926809e83a7930349332f6d02a01cbf46ca22e0214e67f1e113263"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.64.apk",
-      "sha256": "40a12afc583f156011f3013d1fc494bf4d1c6638684e9bec68856728c9682f77",
+      "apk": "trxplayer-2.16.66.apk",
+      "sha256": "dc34d81b83f671aaa2577d7511d033bd5f854aab4231db56ba51764943d8cfc9",
       "code": 21627,
       "web": {
-        "version": "2.16.64",
-        "url": "atv-2.16.64.html",
-        "sha256": "4d6dfab5e6f65eb4099a5cc59d080818fc80362b9274a405835f80c563ca9f8c"
+        "version": "2.16.66",
+        "url": "atv-2.16.66.html",
+        "sha256": "c3a4a786be926809e83a7930349332f6d02a01cbf46ca22e0214e67f1e113263"
       }
     }
   }
