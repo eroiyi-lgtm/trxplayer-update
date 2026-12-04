@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.82",
-    "url": "lg-2.16.82.html",
-    "sha256": "c6c3bcfde10332bdf6730a95d2874d6ae0ea2c09108181008faf6eb00821a91c"
+    "version": "2.16.83",
+    "url": "lg-2.16.83.html",
+    "sha256": "732f67aaeec26085acbea7364dcdbbe3f0c8afcb9c9087ee6727ee9ad8bd6b07"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Untertitel-Liste läuft mit, ohne zuletzt, gewählte Zeile lesbar, klare Meldungen"
+    "Schnellerer Start, weniger Speicher"
   ],
-  "date": "2026-12-04T03:52:46Z",
+  "date": "2026-12-04T03:52:59Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.83.apk",
