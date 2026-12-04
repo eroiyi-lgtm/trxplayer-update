@@ -17,7 +17,7 @@
   "notes": [
     "Untertitel-Liste läuft mit, ohne zuletzt, gewählte Zeile lesbar, klare Meldungen"
   ],
-  "date": "2026-12-04T03:52:18Z",
+  "date": "2026-12-04T03:52:46Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.83.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.79.apk",
-      "sha256": "944affe273524d5d24ad9437d9a5f4f3d26776f9f57b4dd660697afc4eb1b191",
+      "apk": "trxplayer-2.16.83.apk",
+      "sha256": "69e2ce69a86ddcf9516a0314559e13e6d9c815f21491dd091ced4717e40ae294",
       "code": 21627,
       "web": {
-        "version": "2.16.79",
-        "url": "atv-2.16.79.html",
-        "sha256": "d8d1cad2336ebb029d38280fb82b1f740b12ab3485e3733f8994ffe5a490443e"
+        "version": "2.16.83",
+        "url": "atv-2.16.83.html",
+        "sha256": "732f67aaeec26085acbea7364dcdbbe3f0c8afcb9c9087ee6727ee9ad8bd6b07"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.79.apk",
-      "sha256": "944affe273524d5d24ad9437d9a5f4f3d26776f9f57b4dd660697afc4eb1b191",
+      "apk": "trxplayer-2.16.83.apk",
+      "sha256": "69e2ce69a86ddcf9516a0314559e13e6d9c815f21491dd091ced4717e40ae294",
       "code": 21627,
       "web": {
-        "version": "2.16.79",
-        "url": "atv-2.16.79.html",
-        "sha256": "d8d1cad2336ebb029d38280fb82b1f740b12ab3485e3733f8994ffe5a490443e"
+        "version": "2.16.83",
+        "url": "atv-2.16.83.html",
+        "sha256": "732f67aaeec26085acbea7364dcdbbe3f0c8afcb9c9087ee6727ee9ad8bd6b07"
       }
     }
   }
