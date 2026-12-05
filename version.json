@@ -17,16 +17,16 @@
   "notes": [
     "Neuer Name Yikro Player, Live-TV zurückspulen verbessert"
   ],
-  "date": "2026-12-05T13:42:45Z",
+  "date": "2026-12-05T13:42:59Z",
   "pkgs": {
     "mobile": {
-      "apk": "trxplayer-2.16.85.apk",
-      "sha256": "70e167a9859803774da2a3203f5e5413b2a06bf1b14eb86724fddcc493f5fb1e",
+      "apk": "trxplayer-2.16.87.apk",
+      "sha256": "2579622a0e5d2ee80d30a6c066a13eb339c28009d65b251d28f223d0b4347b4e",
       "code": 21627,
       "web": {
-        "version": "2.16.85",
-        "url": "handy-2.16.85.html",
-        "sha256": "afbe5861a5a1df569003f5244a13f773f16e31feabc7343f9856de0aafb56b70"
+        "version": "2.16.87",
+        "url": "handy-2.16.87.html",
+        "sha256": "55fd094112529d30c069084c4ab94605b9a81d2dee27b5c5d1b623d03dd8ee46"
       }
     },
     "tv": {
