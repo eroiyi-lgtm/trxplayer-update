@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.88",
-    "url": "lg-2.16.88.html",
-    "sha256": "344e6e5a5d664dc9b68d3802849e4a2f317573ffbcde12c46fabb3d4cc4180a2"
+    "version": "2.16.90",
+    "url": "lg-2.16.90.html",
+    "sha256": "a4dc523f93b0972cbb9e505ae05975bce1be0040487ec5265222417aef6f9abe"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "LG: TV-Player direkt als Standard beim Senderwechsel"
+    "Leistungsbericht als QR-Code"
   ],
-  "date": "2026-12-05T14:52:39Z",
+  "date": "2026-12-05T14:52:51Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.90.apk",
