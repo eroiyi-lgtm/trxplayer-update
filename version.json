@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.91",
-    "url": "lg-2.16.91.html",
-    "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
+    "version": "2.16.93",
+    "url": "lg-2.16.93.html",
+    "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Sport: Spiel anklicken, Sender läuft sofort"
+    "Fernbedienung: Links/Rechts bleibt in der Zeile, QR gröber"
   ],
-  "date": "2026-12-05T15:10:50Z",
+  "date": "2026-12-05T17:09:31Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
