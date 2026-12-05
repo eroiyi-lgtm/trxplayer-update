@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.96",
-    "url": "lg-2.16.96.html",
-    "sha256": "2651ef9bc3d14b5ea1c956e31777b57efbd9cfe92ae1d181b0c7cb215dd9b431"
+    "version": "2.16.97",
+    "url": "lg-2.16.97.html",
+    "sha256": "cfd7dfdd990421340222762628331f888777901825d2ba2c65c33e0326579319"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Länder im Live-TV wählen"
+    "Magic-Remote-Rad auf Filme/Serien-Titelbild"
   ],
-  "date": "2026-12-05T17:53:31Z",
+  "date": "2026-12-05T17:55:04Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
