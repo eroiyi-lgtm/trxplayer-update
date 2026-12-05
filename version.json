@@ -17,7 +17,7 @@
   "notes": [
     "Leistungsbericht als QR-Code"
   ],
-  "date": "2026-12-05T15:10:17Z",
+  "date": "2026-12-05T15:10:38Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.90.apk",
-      "sha256": "113545446b5b7781b3e5260247548ed15bb8fa6a9e4a4542230d0c05ba8bb882",
+      "apk": "trxplayer-2.16.91.apk",
+      "sha256": "03d64c5741aba76b153c3ed71a129ba1406e91559db820a15dd81d2fe996b7ba",
       "code": 21627,
       "web": {
-        "version": "2.16.90",
-        "url": "atv-2.16.90.html",
-        "sha256": "a4dc523f93b0972cbb9e505ae05975bce1be0040487ec5265222417aef6f9abe"
+        "version": "2.16.91",
+        "url": "atv-2.16.91.html",
+        "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.90.apk",
-      "sha256": "113545446b5b7781b3e5260247548ed15bb8fa6a9e4a4542230d0c05ba8bb882",
+      "apk": "trxplayer-2.16.91.apk",
+      "sha256": "03d64c5741aba76b153c3ed71a129ba1406e91559db820a15dd81d2fe996b7ba",
       "code": 21627,
       "web": {
-        "version": "2.16.90",
-        "url": "atv-2.16.90.html",
-        "sha256": "a4dc523f93b0972cbb9e505ae05975bce1be0040487ec5265222417aef6f9abe"
+        "version": "2.16.91",
+        "url": "atv-2.16.91.html",
+        "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
       }
     }
   }
