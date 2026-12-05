@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.98",
-    "url": "lg-2.16.98.html",
-    "sha256": "4c8dccaa4de1d803d31566bfc459693eac8123ada422c4d5e797cb2266db5988"
+    "version": "2.16.99",
+    "url": "lg-2.16.99.html",
+    "sha256": "5057566baed0736b01ba1b0e295841ba54af5ef2206637d9215de7e281000464"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Zurückspulen: Tages-Spalten"
+    "Absturz-Fix Speicher + Absturz-Wächter"
   ],
-  "date": "2026-12-05T18:41:58Z",
+  "date": "2026-12-05T19:27:10Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
