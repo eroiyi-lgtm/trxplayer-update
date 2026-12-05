@@ -17,7 +17,7 @@
   "notes": [
     "Zurückspulen: Tages-Spalten"
   ],
-  "date": "2026-12-05T18:05:46Z",
+  "date": "2026-12-05T18:41:58Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.93.apk",
-      "sha256": "9b570e1733e34769b801f124fe9f483be8d0c0d946a18d4ce0b4aecf94c5330a",
+      "apk": "trxplayer-2.16.98.apk",
+      "sha256": "4df7ed7fa24ace41441fb688c0ac8d371223e01e953b77e217ca2102bb321e0b",
       "code": 21627,
       "web": {
-        "version": "2.16.93",
-        "url": "atv-2.16.93.html",
-        "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
+        "version": "2.16.98",
+        "url": "atv-2.16.98.html",
+        "sha256": "4c8dccaa4de1d803d31566bfc459693eac8123ada422c4d5e797cb2266db5988"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.93.apk",
-      "sha256": "9b570e1733e34769b801f124fe9f483be8d0c0d946a18d4ce0b4aecf94c5330a",
+      "apk": "trxplayer-2.16.98.apk",
+      "sha256": "4df7ed7fa24ace41441fb688c0ac8d371223e01e953b77e217ca2102bb321e0b",
       "code": 21627,
       "web": {
-        "version": "2.16.93",
-        "url": "atv-2.16.93.html",
-        "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
+        "version": "2.16.98",
+        "url": "atv-2.16.98.html",
+        "sha256": "4c8dccaa4de1d803d31566bfc459693eac8123ada422c4d5e797cb2266db5988"
       }
     }
   }
