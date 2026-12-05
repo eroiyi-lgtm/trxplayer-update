@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.93",
-    "url": "lg-2.16.93.html",
-    "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
+    "version": "2.16.95",
+    "url": "lg-2.16.95.html",
+    "sha256": "308215fb2637e2dfb4dfce3237455cc9c7203d44acea5e7ad9dd374fcff4248f"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Fernbedienung: Links/Rechts bleibt in der Zeile, QR gröber"
+    "Sport: Zurück + Fernbedienung, Qualität automatisch"
   ],
-  "date": "2026-12-05T17:09:59Z",
+  "date": "2026-12-05T17:30:36Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
