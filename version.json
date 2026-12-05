@@ -17,7 +17,7 @@
   "notes": [
     "LG: TV-Player direkt als Standard beim Senderwechsel"
   ],
-  "date": "2026-12-05T14:52:18Z",
+  "date": "2026-12-05T14:52:39Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.90.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.87.apk",
-      "sha256": "2579622a0e5d2ee80d30a6c066a13eb339c28009d65b251d28f223d0b4347b4e",
+      "apk": "trxplayer-2.16.90.apk",
+      "sha256": "113545446b5b7781b3e5260247548ed15bb8fa6a9e4a4542230d0c05ba8bb882",
       "code": 21627,
       "web": {
-        "version": "2.16.87",
-        "url": "atv-2.16.87.html",
-        "sha256": "55fd094112529d30c069084c4ab94605b9a81d2dee27b5c5d1b623d03dd8ee46"
+        "version": "2.16.90",
+        "url": "atv-2.16.90.html",
+        "sha256": "a4dc523f93b0972cbb9e505ae05975bce1be0040487ec5265222417aef6f9abe"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.87.apk",
-      "sha256": "2579622a0e5d2ee80d30a6c066a13eb339c28009d65b251d28f223d0b4347b4e",
+      "apk": "trxplayer-2.16.90.apk",
+      "sha256": "113545446b5b7781b3e5260247548ed15bb8fa6a9e4a4542230d0c05ba8bb882",
       "code": 21627,
       "web": {
-        "version": "2.16.87",
-        "url": "atv-2.16.87.html",
-        "sha256": "55fd094112529d30c069084c4ab94605b9a81d2dee27b5c5d1b623d03dd8ee46"
+        "version": "2.16.90",
+        "url": "atv-2.16.90.html",
+        "sha256": "a4dc523f93b0972cbb9e505ae05975bce1be0040487ec5265222417aef6f9abe"
       }
     }
   }
