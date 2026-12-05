@@ -17,7 +17,7 @@
   "notes": [
     "Fernbedienung: Links/Rechts bleibt in der Zeile, QR gröber"
   ],
-  "date": "2026-12-05T17:09:31Z",
+  "date": "2026-12-05T17:09:59Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.91.apk",
-      "sha256": "03d64c5741aba76b153c3ed71a129ba1406e91559db820a15dd81d2fe996b7ba",
+      "apk": "trxplayer-2.16.93.apk",
+      "sha256": "9b570e1733e34769b801f124fe9f483be8d0c0d946a18d4ce0b4aecf94c5330a",
       "code": 21627,
       "web": {
-        "version": "2.16.91",
-        "url": "atv-2.16.91.html",
-        "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
+        "version": "2.16.93",
+        "url": "atv-2.16.93.html",
+        "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.91.apk",
-      "sha256": "03d64c5741aba76b153c3ed71a129ba1406e91559db820a15dd81d2fe996b7ba",
+      "apk": "trxplayer-2.16.93.apk",
+      "sha256": "9b570e1733e34769b801f124fe9f483be8d0c0d946a18d4ce0b4aecf94c5330a",
       "code": 21627,
       "web": {
-        "version": "2.16.91",
-        "url": "atv-2.16.91.html",
-        "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
+        "version": "2.16.93",
+        "url": "atv-2.16.93.html",
+        "sha256": "696021ee305567a92ab573687c88d49f18a405188d3721fd62efdff6033becc3"
       }
     }
   }
