@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.16.83",
-    "url": "lg-2.16.83.html",
-    "sha256": "732f67aaeec26085acbea7364dcdbbe3f0c8afcb9c9087ee6727ee9ad8bd6b07"
+    "version": "2.16.85",
+    "url": "lg-2.16.85.html",
+    "sha256": "afbe5861a5a1df569003f5244a13f773f16e31feabc7343f9856de0aafb56b70"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Schnellerer Start, weniger Speicher"
+    "Startbildschirm kürzer, Puffern-Ursache im Leistungsbericht"
   ],
-  "date": "2026-12-05T12:34:32Z",
+  "date": "2026-12-05T12:34:44Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.85.apk",
