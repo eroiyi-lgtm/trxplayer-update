@@ -17,7 +17,7 @@
   "notes": [
     "Leistungsbericht LG-Messwerte klarer"
   ],
-  "date": "2026-12-06T00:24:40Z",
+  "date": "2026-12-06T06:52:43Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.16.91.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.16.98.apk",
-      "sha256": "4df7ed7fa24ace41441fb688c0ac8d371223e01e953b77e217ca2102bb321e0b",
+      "apk": "trxplayer-2.17.0.apk",
+      "sha256": "55bba2afc140429198ccffb7768761f2b8646d3de06ab862cd681c132cedf59b",
       "code": 21627,
       "web": {
-        "version": "2.16.98",
-        "url": "atv-2.16.98.html",
-        "sha256": "4c8dccaa4de1d803d31566bfc459693eac8123ada422c4d5e797cb2266db5988"
+        "version": "2.17.0",
+        "url": "atv-2.17.0.html",
+        "sha256": "772ae77354fad1ce85a206d9a493fdf7b1479bef0222b5d7462f06e81d14a63e"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.16.98.apk",
-      "sha256": "4df7ed7fa24ace41441fb688c0ac8d371223e01e953b77e217ca2102bb321e0b",
+      "apk": "trxplayer-2.17.0.apk",
+      "sha256": "55bba2afc140429198ccffb7768761f2b8646d3de06ab862cd681c132cedf59b",
       "code": 21627,
       "web": {
-        "version": "2.16.98",
-        "url": "atv-2.16.98.html",
-        "sha256": "4c8dccaa4de1d803d31566bfc459693eac8123ada422c4d5e797cb2266db5988"
+        "version": "2.17.0",
+        "url": "atv-2.17.0.html",
+        "sha256": "772ae77354fad1ce85a206d9a493fdf7b1479bef0222b5d7462f06e81d14a63e"
       }
     }
   }
