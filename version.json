@@ -17,16 +17,16 @@
   "notes": [
     "Leistungsbericht LG-Messwerte klarer"
   ],
-  "date": "2026-12-06T06:52:43Z",
+  "date": "2026-12-06T06:52:59Z",
   "pkgs": {
     "mobile": {
-      "apk": "trxplayer-2.16.91.apk",
-      "sha256": "03d64c5741aba76b153c3ed71a129ba1406e91559db820a15dd81d2fe996b7ba",
+      "apk": "trxplayer-2.17.0.apk",
+      "sha256": "55bba2afc140429198ccffb7768761f2b8646d3de06ab862cd681c132cedf59b",
       "code": 21627,
       "web": {
-        "version": "2.16.91",
-        "url": "handy-2.16.91.html",
-        "sha256": "f04598407fb158a51625c29c8dd3cd84220b36770bf675e5158e28dee1fb5ecf"
+        "version": "2.17.0",
+        "url": "handy-2.17.0.html",
+        "sha256": "772ae77354fad1ce85a206d9a493fdf7b1479bef0222b5d7462f06e81d14a63e"
       }
     },
     "tv": {
