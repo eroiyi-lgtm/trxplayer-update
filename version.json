@@ -17,7 +17,7 @@
   "notes": [
     "LG 2.17.14: Senderwechsel bei belegter Leitung"
   ],
-  "date": "2026-12-06T20:19:03Z",
+  "date": "2026-12-06T20:21:13Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.17.14.apk",
@@ -30,23 +30,23 @@
       }
     },
     "tv": {
-      "apk": "trxplayer-2.17.12.apk",
-      "sha256": "1e4103b00416c1270215b1e8338a74c88d53b92fb637160115e9e3722da90bf6",
+      "apk": "trxplayer-2.17.14.apk",
+      "sha256": "e739e4cdc3af3ead84383c9a22bc04f3d0d1b4451cd0a3b5386f234565b7d382",
       "code": 21712,
       "web": {
-        "version": "2.17.12",
-        "url": "atv-2.17.12.html",
-        "sha256": "a1db5c1208bb432d22c8c2f7f8a86916ac317be45e5589d9dbcfe08f207c0936"
+        "version": "2.17.14",
+        "url": "atv-2.17.14.html",
+        "sha256": "44437c5143c98b8fb7e2def4c46ac3e6ea4234a46d5dda259ac3cd27ae750286"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.17.12.apk",
-      "sha256": "1e4103b00416c1270215b1e8338a74c88d53b92fb637160115e9e3722da90bf6",
+      "apk": "trxplayer-2.17.14.apk",
+      "sha256": "e739e4cdc3af3ead84383c9a22bc04f3d0d1b4451cd0a3b5386f234565b7d382",
       "code": 21712,
       "web": {
-        "version": "2.17.12",
-        "url": "atv-2.17.12.html",
-        "sha256": "a1db5c1208bb432d22c8c2f7f8a86916ac317be45e5589d9dbcfe08f207c0936"
+        "version": "2.17.14",
+        "url": "atv-2.17.14.html",
+        "sha256": "44437c5143c98b8fb7e2def4c46ac3e6ea4234a46d5dda259ac3cd27ae750286"
       }
     }
   }
