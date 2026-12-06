@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.17.4",
-    "url": "lg-2.17.4.html",
-    "sha256": "1cc20cf8a588441d2f00e76cef2ac66f2836a82da268f28ea237c47356e0acb2"
+    "version": "2.17.7",
+    "url": "lg-2.17.7.html",
+    "sha256": "d846398ec4582facb5dbc21950b8afdb4087727e0f02f7b751dd3c1329a536cb"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Spulen: große Zielzeit"
+    "LG 2.17.7: Rechts im Live-Vollbild ohne Leiste"
   ],
-  "date": "2026-12-06T10:56:24Z",
+  "date": "2026-12-06T15:07:17Z",
   "pkgs": {
     "mobile": {
       "apk": "trxplayer-2.17.5.apk",
