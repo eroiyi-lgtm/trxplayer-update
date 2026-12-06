@@ -17,16 +17,16 @@
   "notes": [
     "Spulen: große Zielzeit"
   ],
-  "date": "2026-12-06T09:37:57Z",
+  "date": "2026-12-06T10:55:54Z",
   "pkgs": {
     "mobile": {
-      "apk": "trxplayer-2.17.4.apk",
-      "sha256": "64e2fd6adc138fa02f8a6d7aa2eba9dfae5af12f14bf16ad62862c62a3be7ae4",
-      "code": 21703,
+      "apk": "trxplayer-2.17.5.apk",
+      "sha256": "99985b2d5de24484f1e6e31c17eefa2e60ee917e32ea69b15af4fbd1395d54f6",
+      "code": 21705,
       "web": {
-        "version": "2.17.4",
-        "url": "handy-2.17.4.html",
-        "sha256": "1cc20cf8a588441d2f00e76cef2ac66f2836a82da268f28ea237c47356e0acb2"
+        "version": "2.17.5",
+        "url": "handy-2.17.5.html",
+        "sha256": "77966a238cd5c6dc5f42bc0e868cc7ae08e0ecb599725aa7c795fe96fe99c760"
       }
     },
     "tv": {
