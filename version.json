@@ -20,16 +20,16 @@
   "date": "2026-12-06T20:21:13Z",
   "pkgs": {
     "mobile": {
-      "apk": "yikro-4.0.15-handy.apk",
-      "sha256": "6c8298a946d17d3676db9c41ab12d356293a817e360bb867fbb419711bc3d8d0",
-      "code": 40015,
+      "apk": "yikro-4.0.17-handy.apk",
+      "sha256": "98bb6f0c3d62a2c452bf654ea96f5a519bceb52a9bc1512bf6a2b474a0ee47e0",
+      "code": 40017,
       "web": {
         "version": "2.17.15",
         "url": "handy-2.17.15.html",
         "sha256": "4f8c5e3b9419c91a5bfa412856ad24b6d1d70b5264bc6f76dcd79a6ac6708e27"
       },
-      "version": "4.0.15",
-      "size": 100641789
+      "version": "4.0.17",
+      "size": 100641785
     },
     "tv": {
       "apk": "trxplayer-2.17.14.apk",
