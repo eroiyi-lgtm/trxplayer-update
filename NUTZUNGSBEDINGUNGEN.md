@@ -21,7 +21,7 @@ Einrichten, Live-TV, TV-Guide, Favoriten, Suche, Profile, Erinnerungen und das D
 Premium kannst du einmal 30 Tage kostenlos testen. Der Test endet von selbst, ist kein Abo und verlängert sich nicht. Danach gibt es Premium als Monatsabo oder als einmaligen Kauf (lebenslang) zu den Preisen, die vor dem Kauf angezeigt werden.
 
 - **Kauf über Google Play oder den Amazon Appstore:** Kauf, Bezahlung, Abo-Verlängerung, Kündigung und Erstattung wickelt der jeweilige Store ab; dafür gelten zusätzlich dessen Bedingungen. Premium gilt für dein Store-Konto. Kündigen kannst du jederzeit in deinem Store-Konto (Google Play: Profil → Zahlungen und Abos → Abos; Amazon: Mitgliedschaften und Abonnements).
-- **Kauf über unsere Website (direkte Fassung):** Es gelten unsere [AGB](https://moxvela-lizenz.netlify.app/agb.html) und die [Widerrufsbelehrung](https://moxvela-lizenz.netlify.app/widerruf.html). Premium gilt für das freigeschaltete Gerät. Kündigen und widerrufen kannst du jederzeit unter [Abo verwalten](https://moxvela-lizenz.netlify.app/konto.html).
+- **Kauf über unsere Website (direkte Fassung):** Es gelten unsere [AGB](https://moxvela-lizenz.netlify.app/agb.html) und die [Widerrufsbelehrung](https://moxvela-lizenz.netlify.app/widerruf.html). Premium gilt für das freigeschaltete Gerät. Kündigen kannst du jederzeit unter [Verträge hier kündigen](https://moxvela-lizenz.netlify.app/konto.html#kuendigen), widerrufen unter [Vertrag widerrufen](https://moxvela-lizenz.netlify.app/konto.html#widerruf).
 
 ## 5. Nutzungsrecht
 

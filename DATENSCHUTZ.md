@@ -116,7 +116,9 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Kauf) und lit. c DSGVO (gesetzliche
 
 ### 4.5 Widerruf und Kündigung über die Website
 
-Nutzt du „Vertrag widerrufen“, verarbeiten wir Name, E-Mail-Adresse, Vertragsangabe, deinen freiwilligen Hinweis und den Zeitpunkt, um den Widerruf zu bearbeiten und dir die gesetzlich vorgeschriebene Eingangsbestätigung per E-Mail zu senden (Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit § 356a BGB). Wir erhalten die Angaben nur per E-Mail; der Server speichert sie nicht. Kündigst du ein Monatsabo, geschieht das im Kundenbereich von Stripe.
+Nutzt du „Vertrag widerrufen“, verarbeiten wir Name, E-Mail-Adresse, Vertragsangabe, deinen freiwilligen Hinweis und den Zeitpunkt, um den Widerruf zu bearbeiten und dir die gesetzlich vorgeschriebene Eingangsbestätigung per E-Mail zu senden (Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit § 356a BGB). Wir erhalten die Angaben nur per E-Mail; der Server speichert sie nicht.
+
+Nutzt du „Verträge hier kündigen“, verarbeiten wir Name, E-Mail-Adresse, Vertragsangabe, Art und gewünschten Zeitpunkt der Kündigung (bei außerordentlicher Kündigung den Grund) und den Zeitpunkt des Eingangs, um die Kündigung auszuführen und dir die gesetzlich vorgeschriebene Bestätigung per E-Mail zu senden (Art. 6 Abs. 1 lit. b und c DSGVO in Verbindung mit § 312k BGB). Ist die Vertragsangabe eine Geräte-ID mit Monatsabo, beenden wir das Abo bei Stripe zum Ende des bezahlten Monats.
 
 ### 4.6 Kontakt
 
