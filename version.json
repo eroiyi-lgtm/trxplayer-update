@@ -17,7 +17,7 @@
   "notes": [
     "Programm bleibt frisch im Standby, Anbieter-Nachfragen begrenzt, Tasten- und Konto-Fixes"
   ],
-  "date": "2026-12-11T09:39:36Z",
+  "date": "2026-12-13T13:17:21Z",
   "pkgs": {
     "mobile": {
       "apk": "yikro-4.0.17-handy.apk",
@@ -32,23 +32,23 @@
       "size": 100641785
     },
     "tv": {
-      "apk": "trxplayer-2.17.14.apk",
-      "sha256": "e739e4cdc3af3ead84383c9a22bc04f3d0d1b4451cd0a3b5386f234565b7d382",
-      "code": 21712,
+      "apk": "trxplayer-2.17.17.apk",
+      "sha256": "e9b739dc1f84e46cf4fabf8f4f0e8cb775c9df22d51383210dfa3382062da08b",
+      "code": 21717,
       "web": {
-        "version": "2.17.14",
-        "url": "atv-2.17.14.html",
-        "sha256": "44437c5143c98b8fb7e2def4c46ac3e6ea4234a46d5dda259ac3cd27ae750286"
+        "version": "2.17.17",
+        "url": "atv-2.17.17.html",
+        "sha256": "7a8e1733e06c573ae2534aeefa4672b5886e9e9591d7ea8f47acc01f4fac4c3c"
       }
     },
     "fire": {
-      "apk": "trxplayer-2.17.14.apk",
-      "sha256": "e739e4cdc3af3ead84383c9a22bc04f3d0d1b4451cd0a3b5386f234565b7d382",
-      "code": 21712,
+      "apk": "trxplayer-2.17.17.apk",
+      "sha256": "e9b739dc1f84e46cf4fabf8f4f0e8cb775c9df22d51383210dfa3382062da08b",
+      "code": 21717,
       "web": {
-        "version": "2.17.14",
-        "url": "atv-2.17.14.html",
-        "sha256": "44437c5143c98b8fb7e2def4c46ac3e6ea4234a46d5dda259ac3cd27ae750286"
+        "version": "2.17.17",
+        "url": "atv-2.17.17.html",
+        "sha256": "7a8e1733e06c573ae2534aeefa4672b5886e9e9591d7ea8f47acc01f4fac4c3c"
       }
     }
   }
