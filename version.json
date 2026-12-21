@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.17.17",
-    "url": "lg-2.17.17.html",
-    "sha256": "7a8e1733e06c573ae2534aeefa4672b5886e9e9591d7ea8f47acc01f4fac4c3c"
+    "version": "2.17.18",
+    "url": "lg-2.17.18.html",
+    "sha256": "8d4acd8e604fdc0ab3ea350478521b8259a451a79f876b89db485a3d451c7228"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Programm bleibt frisch im Standby, Anbieter-Nachfragen begrenzt, Tasten- und Konto-Fixes"
+    "Kein Nachladen von TV-Guide und Playlist mitten im Film"
   ],
-  "date": "2026-12-13T13:17:21Z",
+  "date": "2026-12-21T21:42:21Z",
   "pkgs": {
     "mobile": {
       "apk": "yikro-4.0.18-handy.apk",
