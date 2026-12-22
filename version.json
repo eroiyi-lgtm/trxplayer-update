@@ -5,9 +5,9 @@
   "sha256": "b2a6e3bde4262b10828648427d5fdd5a60d05e4bad2cb7ce6eaa444de81df06a",
   "size": 2174496,
   "web": {
-    "version": "2.17.21",
-    "url": "lg-2.17.21.html",
-    "sha256": "9b3daaaf7258c47d0530c66e7047c8f70a0c9530c3511cbf7c0c944134ae592a"
+    "version": "2.17.22",
+    "url": "lg-2.17.22.html",
+    "sha256": "a34168102798ccba08625250b463316fb440d7ace45b023aead4fc14dc4e580b"
   },
   "tizen": {
     "version": "2.16.51",
@@ -15,9 +15,9 @@
     "sha256": "e45aeb9c1c562b50cda41e6d7c9c2875f27f2259876f1aa2c2227d3b8e445ca2"
   },
   "notes": [
-    "Hoch direkt ins Menü, Listen gleiten, TV-Guide in Teilen (schnellerer Start)"
+    "Live im kleinen Bild ruhiger: kein Guide-Nachladen nebenbei, weniger Hänger beim Umschalten"
   ],
-  "date": "2026-12-21T21:54:26Z",
+  "date": "2026-12-22T04:19:06Z",
   "pkgs": {
     "mobile": {
       "apk": "yikro-4.0.18-handy.apk",
